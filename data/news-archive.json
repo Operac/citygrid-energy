@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-11-29T13:24:23.812Z",
+  "updatedAt": "2026-11-30T15:27:51.941Z",
   "items": [
+    {
+      "region": "Nigeria",
+      "title": "Saisir l’instant: the renewables opportunity for Senegal’s economic growth and green industrialisation",
+      "source": "Zero Carbon Analytics",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYm1nRUNZcW9NUWhOd0xfYmFiUjFzVzBzM2JMSjd4cnFPTFNQLUcxbV93MTB4dzlRbkNmbkd6SHRLTFZfTGlmYVBOWmdHeEw4dXQ4bF9fOUhSNGoyLUE2QlhodTcwaDI3WWcydlBrMGhIRDItOTZGVFNzUm1mLWV2Z2ZGSVV6U0FvOWZRN2RaY2d2dlJxaENObDNRamFjUW1OemVBOGhQdVJnRXJyd1dDYQ?oc=5",
+      "publishedAt": "2026-11-30T15:15:49.000Z"
+    },
     {
       "region": "Nigeria",
       "title": "Nigeria Projected To Account For Half Of West Africa’s Electricity Demand Between 2025-2035",
@@ -31,10 +38,24 @@
     },
     {
       "region": "Nigeria",
+      "title": "A nation in darkness cannot industrialise",
+      "source": "TheCable",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lNmtyRjNPTFJwY1ZxRGZrQXNjR1VfZlhSNHgzS1BsWDZSNnNiMGsxczRUN2k1OEptdjBONk40WUxWblBFeEZIMFBnV0hmMV9rTGtsLUsxOGFCLWNWMi1CRS1aaVNZTWRLWHZFR1JRaW5ETHZl?oc=5",
+      "publishedAt": "2026-11-26T17:49:00.000Z"
+    },
+    {
+      "region": "Nigeria",
       "title": "Nigeria’s Companies Invest in Power Resilience Initiatives",
       "source": "pan african visions",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmg3VEh3WWtBOFBBejAtcWJjbXI3eUNOUzVfSklXZnk0SmpvTk5hbzZEYjgzeDVpLXhsY0tBbXNuWXQyZUFaNEVJWm9iNkktQU8xV29TVWRjQlFqS2JQWFFOazdWSzJyd3R4cmtrQWxWNkxiY3Q3SmxQTTVRRWROaHhIX19PUGl4eklpUmIzM2p0MDBIRTBXb3RsLTk?oc=5",
       "publishedAt": "2026-11-26T15:43:49.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "Nigerian Manufacturers Spend ₦842 Billion on Energy in Nine Months",
+      "source": "Arise News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYVFMMEhhZ3pFWENGN2ZRQ1MySVVtTXZ4V2xkbnVUblJCTFpPVXhXSFppM1ZneG1fRF9CWHVWcF9xejlJZXFVTGg5WXU1NzdzUHcyRkZkcmRnbGM2dEhrclVKTXF3czRLbk93Z2FNY0pURmVGZEp3Tk9BdEhzQ1FGWTFKWXc5c205V0syWEdlZzNFN3JlRkJkRjVqazU?oc=5",
+      "publishedAt": "2026-11-26T09:35:53.000Z"
     },
     {
       "region": "Nigeria",
@@ -156,17 +177,17 @@
       "publishedAt": "2026-11-19T09:20:43.000Z"
     },
     {
-      "region": "Africa",
-      "title": "Greenpeace unveils wind turbine inside COP31, demanding fossil fuel phase-out and concrete climate finance",
-      "source": "Greenpeace",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTGNIdkliMnlhT1lHN0FEYUYwX1V5MURIM1NUS1EybnBpOFRuWUdrU05YZXFXYXAtc1VyR2dGc2tRZWJ1ZWlrYmZaQ2VpZDRIbjRkd1RjR3hyTEFBMGtPUlV2N3FEc3UzZXQtZF84ZXJQZkFNRnVYaFhoVlZUTEZILUZEMzRkS0tiZkZBSkJELXRyRDloTFZrUFN2WWJpcmZGX0JkUmQ4eV92bHBicFdtZW5zcm5jWXJjRVFPM19Hd2hlRHVUNHV2U3RCSENrMVlhNnRhd0s1ZXA3aXN4ZWpIcFlKS2FyX3ZpbFQ0?oc=5",
-      "publishedAt": "2026-11-19T08:00:00.000Z"
-    },
-    {
       "region": "World",
       "title": "Renewable Resources: The Impact of Green Energy on the Economy",
       "source": "Business.com",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbVdYM1FNb0Zrcm9rSlFQbmNpRHpNZExYekNhSWI1RDNIdElNbG5IdU5HVGRLbGFFRWRSZ1Z3dDNHNV82T3doeW9NTUk5VFdySWF6WlBmMFhjLWxNamp1MXdHS3A0VGJnbGRXclZDcVdIZ1N6NDN3T3JkSFYyN2F0bzBB?oc=5",
+      "publishedAt": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "region": "Africa",
+      "title": "Greenpeace unveils wind turbine inside COP31, demanding fossil fuel phase-out and concrete climate finance",
+      "source": "Greenpeace",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTGNIdkliMnlhT1lHN0FEYUYwX1V5MURIM1NUS1EybnBpOFRuWUdrU05YZXFXYXAtc1VyR2dGc2tRZWJ1ZWlrYmZaQ2VpZDRIbjRkd1RjR3hyTEFBMGtPUlV2N3FEc3UzZXQtZF84ZXJQZkFNRnVYaFhoVlZUTEZILUZEMzRkS0tiZkZBSkJELXRyRDloTFZrUFN2WWJpcmZGX0JkUmQ4eV92bHBicFdtZW5zcm5jWXJjRVFPM19Hd2hlRHVUNHV2U3RCSENrMVlhNnRhd0s1ZXA3aXN4ZWpIcFlKS2FyX3ZpbFQ0?oc=5",
       "publishedAt": "2026-11-19T08:00:00.000Z"
     },
     {
@@ -254,13 +275,6 @@
       "publishedAt": "2026-11-17T09:55:15.000Z"
     },
     {
-      "region": "Nigeria",
-      "title": "Addressing the electricity challenge",
-      "source": "The Sun Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FdTZENTB1MHZCa3pEWmFkcDFDWndZTXZwV1UyczNIby1WbmluWFlOalFjM1NnSGJTZTdhWEZ4eGhMeWZhOHk3Q0R3a0x2RTZDTi1yb2ZNbjdHSmh1Y0htQ3p5OGNHQQ?oc=5",
-      "publishedAt": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "region": "Africa",
       "title": "Adding wind to solar and batteries cuts the cost of firm renewable power almost everywhere, Ember finds",
       "source": "Green Building Africa",
@@ -268,17 +282,24 @@
       "publishedAt": "2026-11-17T08:00:00.000Z"
     },
     {
-      "region": "World",
-      "title": "New Energy World magazine",
-      "source": "Energy Institute",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ISmhDaDJhcTctVFR6VTVodHBUMXdjb0pCWlIyVXVqcGNIWVlva3FxSUxVd0hrT1doNmNtbm92QTl4aWRzcDRZbmFFbGIyNm5aTmFTaDJjWDNTRkNqOUd6VnZ1YTNSdnRxc1lOT1NOLXd5Sy1kakE?oc=5",
-      "publishedAt": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "region": "Africa",
       "title": "JUWI South Africa appoints Guy Mottram managing director as company builds on 400 mw solar portfolio",
       "source": "Africa Sustainability Matters",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRjdvRUNXVUxOT2V1Vi1hbW1rS2VsMzJuQ2dKSWtjNExoRmlwRnZmMlExaGVLWnhqeE1oOVZUN2JzbnNiSlAyRDNoSmI3Yi1FVUNSMmdTX1dnSGt4ZkdKeUZtcDRKNXExOU14R0FxTS1ya3ZVR0lnalg2YUczZnFvOGFnU3YwaFd5cklOZFUtd2N6U1l6V0NEWVVRWlRkTEM1eHhsYWFwNm5pckJ5cGxqUmxrTHlDNDMxc2diSEF1YkpMdkJKRWhSc3hfZVRETjNjRDVkNnRzX0M?oc=5",
+      "publishedAt": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "Addressing the electricity challenge",
+      "source": "The Sun Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FdTZENTB1MHZCa3pEWmFkcDFDWndZTXZwV1UyczNIby1WbmluWFlOalFjM1NnSGJTZTdhWEZ4eGhMeWZhOHk3Q0R3a0x2RTZDTi1yb2ZNbjdHSmh1Y0htQ3p5OGNHQQ?oc=5",
+      "publishedAt": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "region": "World",
+      "title": "New Energy World magazine",
+      "source": "Energy Institute",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ISmhDaDJhcTctVFR6VTVodHBUMXdjb0pCWlIyVXVqcGNIWVlva3FxSUxVd0hrT1doNmNtbm92QTl4aWRzcDRZbmFFbGIyNm5aTmFTaDJjWDNTRkNqOUd6VnZ1YTNSdnRxc1lOT1NOLXd5Sy1kakE?oc=5",
       "publishedAt": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -366,17 +387,17 @@
       "publishedAt": "2026-11-11T16:05:23.000Z"
     },
     {
-      "region": "World",
-      "title": "IEA: Renewable Energy Capacity to Grow 4,800 GW by 2031",
-      "source": "Energy Digital Magazine",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaktpbzdQdXNRWVNpOGNNa1FEWXVDYVVBSWZybktHTEJFVl9UbERDWjJMaUtvQklVY2xIWmJ2Mnl2VVphV2pXRE0yZ0FrLVp1Rm1Cb3FIbzZydkVCTUhObTU3NWMzQXNzbVJZMXhiRWRHQmpUOUQ5cnJGSENqUGQzR1FHZE5tVnVtRTVwUDV3?oc=5",
-      "publishedAt": "2026-11-11T15:39:44.000Z"
-    },
-    {
       "region": "Africa",
       "title": "An ‘age of gas’ beckons as African governments look to mid- and downstream investors",
       "source": "African Energy",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWnJuQnNpY3R5RElLNlNoanM3NGRkaVF2VkVaWmJDczJ0bDdxbGFKWW9KdF81ekMxckVmb1gydTQxd1NYWEJqdWdnQ0hfZ0JiM3Y4S2VPYTBteWc0ZjQzYzB4WGhXTXk1MTVDOW04b1YxVzhYc0RYNkdlX2dLNzVZTmtXRHhySXlLczRBOEMySXpwQ0xqOHlQcHI4bjJSeXo2VGFmdWF3OTdBVTBlUXc?oc=5",
+      "publishedAt": "2026-11-11T08:00:00.000Z"
+    },
+    {
+      "region": "World",
+      "title": "IEA: Renewable Energy Capacity to Grow 4,800 GW by 2031",
+      "source": "Energy Digital",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaktpbzdQdXNRWVNpOGNNa1FEWXVDYVVBSWZybktHTEJFVl9UbERDWjJMaUtvQklVY2xIWmJ2Mnl2VVphV2pXRE0yZ0FrLVp1Rm1Cb3FIbzZydkVCTUhObTU3NWMzQXNzbVJZMXhiRWRHQmpUOUQ5cnJGSENqUGQzR1FHZE5tVnVtRTVwUDV3?oc=5",
       "publishedAt": "2026-11-11T08:00:00.000Z"
     },
     {
@@ -423,16 +444,23 @@
     },
     {
       "region": "Nigeria",
-      "title": "FG Moves to Establish Special Power Lines to Boost Manufacturing",
-      "source": "Asaba Metro News",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvcVc0anJxRHJiZXY4UFl1ZkwzNk9mY3p2UEJmT2tVankybEhGZ3V6VE1LZXdDRnlJa1NaYURBNVFsS0RQTHpkaWh6aW5oaWtPTy16Zy1xSGpiZ1lkNUp0LVFpbDVPMXpTeEZ0eGFhYURPWDZa?oc=5",
+      "title": "Energy expenses gulp N820.7bn from listed industrial firms in 9 months",
+      "source": "The Sun Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcnR2aHhONjVIM2Z1QVpZa3B1bDZQRW52NXNxaGxRYlZ0TlB2ZWk4TEZ1Q1JnZFR5TW43QmUxNktrRHhJUFB6c3F6ZHB6aFVVbGQxTkhuNDVwcVh5d2tfSnF6MkczeVNoU3NKY1BZemZ5UEtuMktHMXk5VllJU1FKU05VZi11aklkSzF6emNqcWF4VnM?oc=5",
+      "publishedAt": "2026-11-10T08:00:00.000Z"
+    },
+    {
+      "region": "World",
+      "title": "COP31 set to usher in the ‘age of electrification’, says president",
+      "source": "Sustainability Online",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ3MwYVE4YUpfX3BSVkloUVNRWm56TzBZN21ZSkVMa3JNTFlwUUNxS01NZHVWSFBEaWlQanprdFU5Y1pla3F6aXlVMzc2elJEX3NjT2c4cDFQVUE1Qm5Ld2tGZF8yU1lVZldZUVNlUWFtQVlSaG5FMDRBMHdFVVQ3S2U0cHhCRnJHczdwbGV4S0IzX0pOTS0zYzdPVERJUHJUdUZGaQ?oc=5",
       "publishedAt": "2026-11-10T08:00:00.000Z"
     },
     {
       "region": "Nigeria",
-      "title": "Energy expenses gulp N820.7bn from listed industrial firms in 9 months",
-      "source": "The Sun Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcnR2aHhONjVIM2Z1QVpZa3B1bDZQRW52NXNxaGxRYlZ0TlB2ZWk4TEZ1Q1JnZFR5TW43QmUxNktrRHhJUFB6c3F6ZHB6aFVVbGQxTkhuNDVwcVh5d2tfSnF6MkczeVNoU3NKY1BZemZ5UEtuMktHMXk5VllJU1FKU05VZi11aklkSzF6emNqcWF4VnM?oc=5",
+      "title": "FG Moves to Establish Special Power Lines to Boost Manufacturing",
+      "source": "Asaba Metro News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvcVc0anJxRHJiZXY4UFl1ZkwzNk9mY3p2UEJmT2tVankybEhGZ3V6VE1LZXdDRnlJa1NaYURBNVFsS0RQTHpkaWh6aW5oaWtPTy16Zy1xSGpiZ1lkNUp0LVFpbDVPMXpTeEZ0eGFhYURPWDZa?oc=5",
       "publishedAt": "2026-11-10T08:00:00.000Z"
     },
     {
@@ -444,17 +472,17 @@
     },
     {
       "region": "World",
-      "title": "COP31 set to usher in the ‘age of electrification’, says president",
-      "source": "Sustainability Online",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ3MwYVE4YUpfX3BSVkloUVNRWm56TzBZN21ZSkVMa3JNTFlwUUNxS01NZHVWSFBEaWlQanprdFU5Y1pla3F6aXlVMzc2elJEX3NjT2c4cDFQVUE1Qm5Ld2tGZF8yU1lVZldZUVNlUWFtQVlSaG5FMDRBMHdFVVQ3S2U0cHhCRnJHczdwbGV4S0IzX0pOTS0zYzdPVERJUHJUdUZGaQ?oc=5",
-      "publishedAt": "2026-11-10T08:00:00.000Z"
-    },
-    {
-      "region": "World",
       "title": "COP31 presidency pitches for global 35-by-35 electrification pledge, India may skip signing this informal",
       "source": "The Times of India",
       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQaVJhSlJ1Y2xnQ05BQ2twNFRGWkNuRnJfQmp6YnZQai13ZmxXZ2tOS0s4RWdCc09ZSm9ZTjI3N1NpN25QSUxYd0FObS1WTFN1RkJlYzZDa0ZWS1dUcGlub250VEZwd21RUi1ja0JZSzZzNVNMYXJnX1ZucVgzYmdOZHBIbzUxWl9OUWl6YjhKV0s2eXJJUXFqSEM1eENpal85enhtRG85Q0hPWmt1TGFkMTV6Z3FsR2RzTm5kOElwbFcwdVZ6ajhmdEpxMWNVVFpzRmtDbHBpMDBiRnlrYlpxNEpuV01xR3VaUWpCRngyWDktTVJLWXJFbWZ1NTB4TWotUEY1c1JGbGRpdm9VaFpvbtIBlgJBVV95cUxOYUFRbEhyWFpLeEpicUNTWXdUamU4UDA1SkZqOHNKTkVBYmdCR2dSNGJKbElyY2c3ZnNqVUhRcHN3Z0N4Z3hhOGtRVENWdktXVkxWenRDU2ZqWHg5MEhrTkhCcWVrSDNSRzd2QTNyLW96NmRfRVM0bEtEa0NzSXNGXzRnQTkyek5JS0hKbk04NWFrX1RPdmstV2hGeHRweTc4QXBPNzhoeDlFc2VOakt2OW1oTURyeE02NmNwSllqZVJUUERoTk5KTjJoNGJ6aDlXMWxYeWRFMFItNGZNc2x6eWdINVdiQUwwRW9mTFJQUE9GMDZkYTZLT1p6MUtORzNOZDBYc2FDcWYyTDN6UkZfdDRWdWcyQQ?oc=5",
       "publishedAt": "2026-11-10T08:00:00.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "Gas supply reliability and regional trade will shape West Africa’s energy growth",
+      "source": "S&P Global",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOMWFPcVRDUVV3a05hRVZ5LUROZ1gtVi1Saks4RmN5VXhxeTI3emJ4RjNaYUN5NTJnUEhKQ1RJRm83MW9QTWZTaU92VEwzb1FFUF96VXk0aThkcG9mbHJGNVhxVUlxcFY1eG9xa195V0thMzQ1X2VNYzg2d3JubHhrSEZTcm5Ec1F3ZjJ6YWQ3N1JJelZsNkM0WmJvdjhkN2hhWmM1U1U1Rk1BbXpwRlFkdS1FRkx2UkpHSWttc0Vpc0p2RW95WW9SSVM2UUlqUHpDMi1vQXlXTGt1ZFJ6aGtpWktiQktuVmJ2ZUI4TGFqelg4S3RCX3ZhcEViaGxWMk0tRU12NzlXeHZ5eWVHVEsxbW1ZUXNHUVdoR0hZNTdRampzcWF3MllJ?oc=5",
+      "publishedAt": "2026-11-09T08:00:00.000Z"
     },
     {
       "region": "World",
@@ -471,10 +499,10 @@
       "publishedAt": "2026-11-09T08:00:00.000Z"
     },
     {
-      "region": "Nigeria",
-      "title": "Gas supply reliability and regional trade will shape West Africa’s energy growth",
-      "source": "S&P Global",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOMWFPcVRDUVV3a05hRVZ5LUROZ1gtVi1Saks4RmN5VXhxeTI3emJ4RjNaYUN5NTJnUEhKQ1RJRm83MW9QTWZTaU92VEwzb1FFUF96VXk0aThkcG9mbHJGNVhxVUlxcFY1eG9xa195V0thMzQ1X2VNYzg2d3JubHhrSEZTcm5Ec1F3ZjJ6YWQ3N1JJelZsNkM0WmJvdjhkN2hhWmM1U1U1Rk1BbXpwRlFkdS1FRkx2UkpHSWttc0Vpc0p2RW95WW9SSVM2UUlqUHpDMi1vQXlXTGt1ZFJ6aGtpWktiQktuVmJ2ZUI4TGFqelg4S3RCX3ZhcEViaGxWMk0tRU12NzlXeHZ5eWVHVEsxbW1ZUXNHUVdoR0hZNTdRampzcWF3MllJ?oc=5",
+      "region": "World",
+      "title": "Ammonia Fuel Market Size, Share, Trends| Growth Report [2034]",
+      "source": "Fortune Business Insights",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xMnp6VVh4Ym1LUUdqSkF6Q2N6a1NLYkhfbzVyQ252c2Y1cHZuQ2kxTlkzcUxBaTRwcHR0X1VFeEFvY0xacGhFemp1UkV6eDVPb0pLZTJIU29PYnFGYUVaUlVCNkM3cXVLX0RrUVlLQjZyWXMx?oc=5",
       "publishedAt": "2026-11-09T08:00:00.000Z"
     },
     {
@@ -482,13 +510,6 @@
       "title": "In Nigeria, solar panels are the new wedding gift",
       "source": "Los Angeles Times",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWF93MXZ0d1hrb08xSkFTLXUxS0RtWFlXa21yWlVMcFYteVpJemhhbG5PUDYxZHpVanhtLUpQSmF1UnRzMmZhRzBMdTNQSW9xY3lOOE11SzA1MnF5S1E5MkNZOUlCWlB2RUNEenBFZ2p6TE0wSXpZTU50VzZ2eTY3eWgyR3BxUkpvbzY0aVJaWUU0UmdLcDlHY0s2YWstZw?oc=5",
-      "publishedAt": "2026-11-09T08:00:00.000Z"
-    },
-    {
-      "region": "World",
-      "title": "Ammonia Fuel Market Size, Share, Trends| Growth Report [2034]",
-      "source": "Fortune Business Insights",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xMnp6VVh4Ym1LUUdqSkF6Q2N6a1NLYkhfbzVyQ252c2Y1cHZuQ2kxTlkzcUxBaTRwcHR0X1VFeEFvY0xacGhFemp1UkV6eDVPb0pLZTJIU29PYnFGYUVaUlVCNkM3cXVLX0RrUVlLQjZyWXMx?oc=5",
       "publishedAt": "2026-11-09T08:00:00.000Z"
     },
     {
@@ -507,23 +528,23 @@
     },
     {
       "region": "Nigeria",
-      "title": "Nigeria Explores Mobile CNG Stations to Boost Rural Agriculture",
-      "source": "Voice of Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYUZzT1Y2TkdmWUY1aDcxQkdZTm8wZ1VodWdzdmduRFRkdmVOaUh6UWxQNGJEVWt5cWlUTGxnbVppVVdnNkRwUlFFd2VVWm9RTkRsUVZGQXk5em15c3VkNGxRazNRMGluLXNvSThacXRqSDRPUEl6aklTRE9JRWthQ0s3WHVTZmNXUXpn?oc=5",
-      "publishedAt": "2026-11-06T08:00:00.000Z"
-    },
-    {
-      "region": "Nigeria",
       "title": "Rising petrol prices drive households, businesses towards solar power",
       "source": "Business News Nigeria",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObHFZNnBabHFMM3E5S1hvN0ZRUEJXNWdsdzMwU2gzb0ktWjVzWEhUQVNldl9HSVdLeFhvdnE3SEpiUWpDMm5lUThETnVqSUdqWHJhSExSSmJMRFlySjV4V3ZfSUVjRkZLa1BISm1HU0lzaFNwZklUQTduMjMwdWlYTFhmQ1lwQk01VUpRUDlpMF9YV2FnQjBjNTQ0aW9IUTN5aGtYVmo5djNZYklYUl82Wk9pTUNna2FibV9vRTE0RkNIWm1wM29JNlZaM3NuZw?oc=5",
       "publishedAt": "2026-11-06T08:00:00.000Z"
     },
     {
+      "region": "Nigeria",
+      "title": "Nigeria Explores Mobile CNG Stations to Boost Rural Agriculture",
+      "source": "Voice of Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYUZzT1Y2TkdmWUY1aDcxQkdZTm8wZ1VodWdzdmduRFRkdmVOaUh6UWxQNGJEVWt5cWlUTGxnbVppVVdnNkRwUlFFd2VVWm9RTkRsUVZGQXk5em15c3VkNGxRazNRMGluLXNvSThacXRqSDRPUEl6aklTRE9JRWthQ0s3WHVTZmNXUXpn?oc=5",
+      "publishedAt": "2026-11-06T08:00:00.000Z"
+    },
+    {
       "region": "Africa",
-      "title": "Power generation fell 5.2% in September as consumption kept rising",
-      "source": "Business Day",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMy1sZ21hdFA2VzhwU3dvOTIyeW1RMlRxbGhLVzNnZU5vLVdacFNCMmk2RWxlNTlZd1VxV0hnb0RIYThhekh6S2Rpa2tDV1oxVll4TEhuYXZfbFhFOG54OVUzQTZWUzNyOVA3UkZVRGgyVC15N0FlQkVFLXFzZF9hN182bE8zYTBSY0JQY3pfUlhqZlRuMUdUSlFQcDZta3NjdUdVMWVfVnVuTm1xSHpPREhMWQ?oc=5",
+      "title": "The man who lost out to André de Ruyter has a warning about South Africa",
+      "source": "newsday.co.za",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzVza0JuNEZhZTJlZXFJcl8tYUpBM2E3aHc5d3R6X2xtSl90XzkzRlMxNUQ0c2l5bTFxSVE3MDlhYTlwQllRZDBzaW9COXE0Y2p0LVUyakV6T1o4Z1BJaGNWVS1KUkRfeEhzbFNLeGJrSHAwUzQ5SmhBeFpXdHJ0SC1yUTJTaVB2dzFaX1djYXhaYi0ycXNuYmN5YzVaQTJSSTROeEI0OG9Ya1ZFcGh0SEFnd3I?oc=5",
       "publishedAt": "2026-11-06T08:00:00.000Z"
     },
     {
@@ -535,9 +556,9 @@
     },
     {
       "region": "Africa",
-      "title": "The man who lost out to André de Ruyter has a warning about South Africa",
-      "source": "newsday.co.za",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzVza0JuNEZhZTJlZXFJcl8tYUpBM2E3aHc5d3R6X2xtSl90XzkzRlMxNUQ0c2l5bTFxSVE3MDlhYTlwQllRZDBzaW9COXE0Y2p0LVUyakV6T1o4Z1BJaGNWVS1KUkRfeEhzbFNLeGJrSHAwUzQ5SmhBeFpXdHJ0SC1yUTJTaVB2dzFaX1djYXhaYi0ycXNuYmN5YzVaQTJSSTROeEI0OG9Ya1ZFcGh0SEFnd3I?oc=5",
+      "title": "Power generation fell 5.2% in September as consumption kept rising",
+      "source": "Business Day",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMy1sZ21hdFA2VzhwU3dvOTIyeW1RMlRxbGhLVzNnZU5vLVdacFNCMmk2RWxlNTlZd1VxV0hnb0RIYThhekh6S2Rpa2tDV1oxVll4TEhuYXZfbFhFOG54OVUzQTZWUzNyOVA3UkZVRGgyVC15N0FlQkVFLXFzZF9hN182bE8zYTBSY0JQY3pfUlhqZlRuMUdUSlFQcDZta3NjdUdVMWVfVnVuTm1xSHpPREhMWQ?oc=5",
       "publishedAt": "2026-11-06T08:00:00.000Z"
     },
     {
@@ -569,17 +590,17 @@
       "publishedAt": "2026-11-05T18:04:19.000Z"
     },
     {
-      "region": "Nigeria",
-      "title": "Rising energy costs impact manufacturers’ working capital, output",
-      "source": "The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMERRY24ydWFaYkszQXNVV0VmeUVocFduN2VNZHlvVGpZU0NrallrZzNaMjFuWlNJbnRoWlo0TUprczJGWFFRV2dPeUluUTlaLWpnemJvT3B0LUwwRGx4UVhKbHF3cXVUVGdvQjZiUG1rOWZKVGpFaGxvVFlVclJQQTJrTmdxdVlqdXI5ZDJNWXBPWW1ZTzU5Y3JSeF9ScHRtdUxtRw?oc=5",
-      "publishedAt": "2026-11-05T08:00:00.000Z"
-    },
-    {
       "region": "Africa",
       "title": "Free State mielie fields now powering corporate South Africa",
       "source": "SA Good News",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRnRBRW1pTFlKVVFOalZpZWF5R1BDME56bkNzLWo3Y2ZiZXBlRkFHMHlhUV9rLW51ZE5oOXNSUVhPdFdaeGVEdE9qalNCX0QxVmpDWlN4ajRoUDIwd0RGaG15eENOUkJUR1V2WFRUdk45UzF0R3hNaUZsVUk1RGFRSTlibnlMQ0VMLVl2RzVIWWpFVzNo?oc=5",
+      "publishedAt": "2026-11-05T08:00:00.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "Rising energy costs impact manufacturers’ working capital, output",
+      "source": "The Guardian Nigeria News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMERRY24ydWFaYkszQXNVV0VmeUVocFduN2VNZHlvVGpZU0NrallrZzNaMjFuWlNJbnRoWlo0TUprczJGWFFRV2dPeUluUTlaLWpnemJvT3B0LUwwRGx4UVhKbHF3cXVUVGdvQjZiUG1rOWZKVGpFaGxvVFlVclJQQTJrTmdxdVlqdXI5ZDJNWXBPWW1ZTzU5Y3JSeF9ScHRtdUxtRw?oc=5",
       "publishedAt": "2026-11-05T08:00:00.000Z"
     },
     {
@@ -590,6 +611,13 @@
       "publishedAt": "2026-11-05T07:45:00.000Z"
     },
     {
+      "region": "Africa",
+      "title": "Who gets the clean energy jobs and contracts? How Ghana and SA’s plans can do more for women",
+      "source": "Bizcommunity",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeUFBT3M3NERvX2UzZWlEWGdta0hyVmhoaWxNclFQamRjcHBPSkFjYU9peVhtTmFYWmcwSXo2SE1aXzJEeUR0WlRWNzhNR1UtdkluT0tEMDNPVnBxZ3NJeVYwTzZzb29mVWM4aFFJX0lLbE5rekQySjFydzZzNnRhNWJqRW8zM05GMTNadlFEeDRwUm9tc3BBT05QcGtSeG5fUC02NVBiQnlPLXVHQjJwVDN4bUZGQmJONXM5ZjZUUGZUdmdSV3RSWXVtUGlVSHYy?oc=5",
+      "publishedAt": "2026-11-05T06:09:45.000Z"
+    },
+    {
       "region": "Nigeria",
       "title": "Nigeria's petrol subsidy was also an electricity policy",
       "source": "Africa Is a Country",
@@ -598,16 +626,16 @@
     },
     {
       "region": "Nigeria",
-      "title": "Beyond generators: Can shared power make Nigerian factories competitive?",
-      "source": "Business News Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYWFGUDB1RHozdkJPekpvb1NVbGRtRWsxckFJd3c5bFE4Z19LUTAyNDk1dUUxcnEwTE9tSmFBYlZDVDFWQTQ3dUgyY2pxVk1oY2FlUjNaTzdKbFRRSEwyRHBfSktUdDZUQS1PSTYwTkU3ajVrcE9xdE84R2tuOWJQaTU5YTJlQ3ZFYVJRaDNXelRZeWZmdTN1V3BvN3FEVUpqTEo5SDlTYWk3Y3M?oc=5",
+      "title": "DYQUE pitches solar-plus-storage to Nigerian businesses as fuel costs bite",
+      "source": "TechCabal",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1YxM2NhZUhnTkc0QUdmcl9MSmlPWWZnNms0azg4aEV0WFkxWVBxVFZIWm96WDlpekFxektmXzROdHZYTHFOZ3dBM0gzdDN4ejBndGlZMnFvTUZnUVhRYmtFWlFGVXFkM09jV3RxaDd0YU4tQ214ZnJRNGRzY3ZucDBXak95d196Q2gwZmhaUVRERWVGYWtnUUhDY0lvZC1vdDd4RnZDRkwzckJY?oc=5",
       "publishedAt": "2026-11-04T08:00:00.000Z"
     },
     {
       "region": "Nigeria",
-      "title": "DYQUE pitches solar-plus-storage to Nigerian businesses as fuel costs bite",
-      "source": "TechCabal",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1YxM2NhZUhnTkc0QUdmcl9MSmlPWWZnNms0azg4aEV0WFkxWVBxVFZIWm96WDlpekFxektmXzROdHZYTHFOZ3dBM0gzdDN4ejBndGlZMnFvTUZnUVhRYmtFWlFGVXFkM09jV3RxaDd0YU4tQ214ZnJRNGRzY3ZucDBXak95d196Q2gwZmhaUVRERWVGYWtnUUhDY0lvZC1vdDd4RnZDRkwzckJY?oc=5",
+      "title": "Beyond generators: Can shared power make Nigerian factories competitive?",
+      "source": "Business News Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYWFGUDB1RHozdkJPekpvb1NVbGRtRWsxckFJd3c5bFE4Z19LUTAyNDk1dUUxcnEwTE9tSmFBYlZDVDFWQTQ3dUgyY2pxVk1oY2FlUjNaTzdKbFRRSEwyRHBfSktUdDZUQS1PSTYwTkU3ajVrcE9xdE84R2tuOWJQaTU5YTJlQ3ZFYVJRaDNXelRZeWZmdTN1V3BvN3FEVUpqTEo5SDlTYWk3Y3M?oc=5",
       "publishedAt": "2026-11-04T08:00:00.000Z"
     },
     {
