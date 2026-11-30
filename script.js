@@ -41,6 +41,31 @@ supplyForm?.addEventListener('submit', (event) => {
     `Solution interest: ${data.get('supplyType')}`,
     `Additional details: ${data.get('message') || 'None provided'}`
   ].join('\n');
+
+  // Email a copy of the enquiry to hello@citygridenergy.org through FormSubmit (free form-to-email relay).
+  // keepalive lets the request finish even if the visitor switches to WhatsApp straight away.
+  const contact = String(data.get('contact') || '');
+  const emailPayload = {
+    _subject: `New energy enquiry from ${data.get('name')} (${data.get('company')})`,
+    _template: 'table',
+    _captcha: 'false',
+    Name: data.get('name'),
+    Company: data.get('company'),
+    'Phone or email': contact,
+    'Site location': data.get('location'),
+    'Energy requirement': data.get('volume'),
+    'Solution interest': data.get('supplyType'),
+    'Additional details': data.get('message') || 'None provided'
+  };
+  if (contact.includes('@')) emailPayload._replyto = contact;
+  fetch('https://formsubmit.co/ajax/hello@citygridenergy.org', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+    body: JSON.stringify(emailPayload),
+    keepalive: true
+  }).catch(() => {});
+
+  // Open WhatsApp in the same click so pop-up blockers allow it.
   window.open(`https://wa.me/2348065570604?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
 });
 
