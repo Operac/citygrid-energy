@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:20:48.098Z",
+  "updatedAt": "2026-12-06T13:30:08.367Z",
   "items": [
     {
       "region": "World",
@@ -44,6 +44,13 @@
       "publishedAt": "2026-12-02T16:20:46.000Z"
     },
     {
+      "region": "Nigeria",
+      "title": "Nigeria Needs New Approach To Electricity Generation, Distribution - Kayode",
+      "source": "The Whistler Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZGJaY2ZtMzhaQkprZVpfR0FjTDk3R3RuVWdfcTlKM1VuNkExaUx0alRhTGNZUm5PeFlRQWZxZWJnLWxIQktzMDQ4MFBjaUg3ZXA4alBCX3FOWGpIMzQwMUJET1BQSXNETWFIYUlnc3p5aUpQbWdEbzR1QUc5cmJDMkFubDJFcW5HMGxnZjc4cDRhbWZFcVpPcVJiUXY?oc=5",
+      "publishedAt": "2026-12-02T14:55:38.000Z"
+    },
+    {
       "region": "Africa",
       "title": "South African businesses turn to electric fleets to reduce exposure to diesel prices",
       "source": "thenational.co.za",
@@ -70,6 +77,13 @@
       "source": "Techeconomy",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xd0JYM3o3RVlVcWZ6aVFnS0I3TlVpU2NqaEFoMVNEM2NIR3FGd2xoZEotRHQ3cVhyc0IxeFNHUktDX2JrXzJONkh4ZExhbzBtTWVNQlBMMzd6eEdYUGxoZ1lNSWhicWxabnc2WGVQY3pxM25VTzFzdUU0ZEtRWGs?oc=5",
       "publishedAt": "2026-12-01T11:46:24.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "IRENA-ECREEE Joint Webinar: Unlocking Battery Storage Potential for Sustainable Mini-grid Electrification in West Africa",
+      "source": "IRENA - International Renewable Energy Agency",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPay13T1NhNllNWWNGNUdwaVJxbEhLUEh3YzF3NFFLQnFzdXlVVXZTUXZzTGhCNHpmaEpsVm44Y3hRdEI2QldXelJ5RktmR2NEZy02WGRhUDFJZUo1dHdQSzQ5WjZVWEpDRTFrUmJyLVZnQmhlckZMVk1acVB6MzBPRVYtTWFTVXFha190ZVZ3QnB0VS1SX2x1UmtyVFJtcGRYbTIxTURvdTdGX1RsUkZCRno0Wl9aamsxTGpETDZyR2hSSUx2MzRfX0l3?oc=5",
+      "publishedAt": "2026-12-01T10:18:51.000Z"
     },
     {
       "region": "Africa",
@@ -198,11 +212,11 @@
       "publishedAt": "2026-11-23T07:14:49.000Z"
     },
     {
-      "region": "World",
-      "title": "Nigeria World Energy Council Seeks Global Partnerships to Boost Energy Access, Reduce Food Wastage",
-      "source": "THISDAYLIVE",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdFJLcHdzX3o2TmFWV2daTDJBcTl2dnRuNWgyTVFQTUl5T0Iyd1RZUk9NV3JkQkZEM3BERG1ZNnloOW9ZUXJHbmRoY2tQSkZGTllZckctM0dMQUVXdGd5N2RNdGFfQ3pjd1ZXSDcyNDhsWnpoZFEyNFBPZmpELS1TNXpnOENpdmp1QkNjYS1IMHl3RlZxNFRDUXI1cTU4UjEyQzJ6QkZnM2NXQk5Fc24zakUyVXZMczBWcFZzekhTSk9GRE1SQ1FldE9WYnRUcy14VF9R?oc=5",
-      "publishedAt": "2026-11-22T17:03:17.000Z"
+      "region": "Africa",
+      "title": "Ghana: Government commits funding for new renewable and gas capacity",
+      "source": "African Energy",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQnVrTDdLd3Z2RkNnSDZTMExJNUFxczVPTVI0SkYxdXdrVFkza0drZGs4dENxOHFNb3VqOG9rLVFYNXY0Zll2dmh3N0hWUkllM3hxSGhJSnZSaWl3b2dxczhGMWpRVEE2eVNsNDhiTEdjUG1UQkxNYXJXNUNLVnpPLUUxMi1iUm8zSjZaX2ZoMC1FM2NiVkNLTzA2S21JRXZZSFlDOXo0WHdhSHVVaWxuMThCaw?oc=5",
+      "publishedAt": "2026-11-22T14:40:42.000Z"
     },
     {
       "region": "Nigeria",
@@ -217,6 +231,13 @@
       "source": "Premium Times Nigeria",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSmdXTXR0VDJrSnZHNDM0YlBpc1hCY2RYemhhU2VRWHVkUk5ORUxCYVB5T25LcGx6Rm5BeTZLY3VETV91dFVfSzNKcFhfck1oZWRxOHBtX1AzUEVRUkZzSU1TZURCZzZkT2lJMWVhcFdHZlFZT0o1Nkg3aERTUEZ1Y1JUMk1xdWNRRW1YVUhlWGRqYlVhLV9tQkxWX29abzdNeUFHQm5xMG1qUXVZNnlVMXR5Y1BSVW9KQlRHajR2R3Q2dEUwd1A1TVprNHNFeTZlWnhR?oc=5",
       "publishedAt": "2026-11-20T16:21:28.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "What Nigeria Should Demand at COP31",
+      "source": "THISDAYLIVE",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkNoUEx0dWNPeDNLeHp0elgteHZGNUxLTFlDUFI0ak5WQ2d0TWFfQVVEczZpbU5JU2tIcHlac2E1NnNRbVNHaGM2WVI3a2dianJCdnNVeDQ4aXg3VS1NWEF4QURDNW9sTDR3R1pFcWdXbk5WOHk4eFRMWXZJRjV2Yw?oc=5",
+      "publishedAt": "2026-11-20T08:00:00.000Z"
     },
     {
       "region": "Africa",
@@ -436,11 +457,25 @@
       "publishedAt": "2026-11-14T08:00:00.000Z"
     },
     {
+      "region": "World",
+      "title": "Nigeria World Energy Council Seeks Global Partnerships to Boost Energy Access, Reduce Food Wastage",
+      "source": "THISDAYLIVE",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdFJLcHdzX3o2TmFWV2daTDJBcTl2dnRuNWgyTVFQTUl5T0Iyd1RZUk9NV3JkQkZEM3BERG1ZNnloOW9ZUXJHbmRoY2tQSkZGTllZckctM0dMQUVXdGd5N2RNdGFfQ3pjd1ZXSDcyNDhsWnpoZFEyNFBPZmpELS1TNXpnOENpdmp1QkNjYS1IMHl3RlZxNFRDUXI1cTU4UjEyQzJ6QkZnM2NXQk5Fc24zakUyVXZMczBWcFZzekhTSk9GRE1SQ1FldE9WYnRUcy14VF9R?oc=5",
+      "publishedAt": "2026-11-14T08:00:00.000Z"
+    },
+    {
       "region": "Nigeria",
       "title": "Development Bank of Nigeria (DBN)'s $275 Million Climate Fund for -",
       "source": "MSME Africa",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSUtzOERwM2N5OHlCc3JzNUZON1h4SUk2bnRZdERVa09keEN3d0R2RkVNX1NDak13amY0OUlXdlJkUzlQVTJQc2tvYkFzSmk5UU9ZbGU1WUNzb2VZNGJENGJCRTRpTDNkY0hKNzhPRGdpcnNybHBuZ2tla0NqXzI2SGFIVnVjaHIxLVpvbTQxNmFoZjRMNGRIVjFBb3VzVDRKRUY4UWc0YUhKMG9yd1lZVVUtM1pVSjJMbGZ1bUpfc3hwM3VTVWZLV2NwajItUnFkVUZVNFZ4cUV6Q1dzMTl2MV8wQ0RtNjRMRk1HX2FvRHRRZUVGUGdEUWdSb1lUWHpDNmpwdW1HY1Q?oc=5",
       "publishedAt": "2026-11-14T08:00:00.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "Genesis Energy wins two awards at Lagos Energy Summit, reinforcing commitment to power infrastructure development",
+      "source": "TheCable",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUHBlT3JhbTczV1ptdHc4d3ExaVNjSTFzTlVUZVVldXh4eTZMSTRabWZrVG15OC1oUEllZ1dndXpmbm5RNEZPdUJGek5pbWhsNjJMSm11ejdKZXJpNVM1LU1FV01SY1p3di1PelFPWDNIRkVJRUloUVl3RGx5VWRvTUpFbUY5LUdHUFhyMWZFVDYxVDZyYzlRLW1KVnEybzJWNktFN0J6WFgzMlhVal9XY1ZtSDVMYnhvTFpSYndWRjU0T1czamZrTGVRMmI0eDQtd240?oc=5",
+      "publishedAt": "2026-11-13T08:00:00.000Z"
     },
     {
       "region": "Africa",
