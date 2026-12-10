@@ -1,12 +1,54 @@
 {
-  "updatedAt": "2026-12-09T17:55:35.335Z",
+  "updatedAt": "2026-12-10T19:42:11.723Z",
   "items": [
+    {
+      "region": "Africa",
+      "title": "SA closes $1.2 billion renewable energy, battery projects",
+      "source": "Channel Africa",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORk9HMG5yMEZzeVp0UVdRNnM0VEtQSlFneXRBUkN0NjV2UmJtWnJNZS1acE9FMTZreGhsMUMxVFpzTjJqYmdJX3doZ2s5UjJUeEFLNnlaVkRTLXVRNjRlSXVRTS1pMDVLa2tsLUNmYS1jdlNQZ1pKUE5mZGxQa2hVbTdDUXhpelVrR3Zja0Y1OEZpdzh5WTY2a09XNzRLLW4xMEVHcjdvSGN0WDQ?oc=5",
+      "publishedAt": "2026-12-10T16:52:36.000Z"
+    },
+    {
+      "region": "Africa",
+      "title": "South Africa energy: 1,040MW solar deals, new gas tender",
+      "source": "DNE Africa",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MMWFJYURzV0x0Q0FCcWhxZC1SY0FJVlBOZ19fendhbUVlNlRPREdMcGRQSzA0bjQ1RUZYYjBWbngwcnVicFJoSmlNTnJISkJaNmJNc3NpQmdFMTVkSUJSOWIxc3pnMkQwR1lCb25qTzZlUQ?oc=5",
+      "publishedAt": "2026-12-10T16:06:00.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "Solar Panel Imports Jump 169% As Nigerians Seek Alternatives To Grid",
+      "source": "LEADERSHIP Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjhkWnQ5SjhORzg1dmh1UlZMT1FrQmJ6ZzRmd2VLLWlteVhzbWFZSzhYU3NkMkIwOHI5NHB1UzhwR3JMU2RTN01jeE9rby1hdS1zUXRhUWx3aVIwUDRWM2RXa1E5WEU0bURQM0tNRzVCb0xhbUw3RmFVNHg3TXFqRUJfNVZJaTRrWGlZVHpGS3dlOU5v?oc=5",
+      "publishedAt": "2026-12-10T13:07:55.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "How electric mobility and solar power are shaping recovery in the North-East",
+      "source": "Daily Trust",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSU02YVVTUUlmbXZXZlZFLUViZ1pUTkw2dFpTcWdMalBxbzFnOXc2bG9DdDN0Wnk2QWZfSVVuWXhJcHZhaTRDVDJVQW16b2pPYmE5QXNmVmFqUjNBNGFaZUF5dmZkVmFkeTRqQ2I0a282LWEyc3EtLVZkZE5sckV5V3lZRHN3LWZvcTZmeE1tdUNsb2ZYTjZNbXZqMVNUQmZkanc?oc=5",
+      "publishedAt": "2026-12-10T11:34:11.000Z"
+    },
+    {
+      "region": "Africa",
+      "title": "Ramokgopa announces key energy procurement milestones",
+      "source": "South African Government News Agency",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRnBlWnMyUGxVWEhRMkR0SXpYcUVzMmxlLXFfLTRHcGdZU1ZxSFhrODB4cTZpdkwzS0pqM1FLbzgyaFpmUG1YSjV3U3JPTmZiMm95N2pueTBzMmJQazQ2TWRNNFQ1UUY4STNleUpOZFUxMjFGaHhpQ0U1WTZ2and4ZzROMGR6ZW5xVDZLaTBfRXlwZDREX0xv?oc=5",
+      "publishedAt": "2026-12-10T10:59:32.000Z"
+    },
     {
       "region": "Africa",
       "title": "MSGBC countries outline oil and gas plans in Dakar",
       "source": "Energize",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOXzV1eF9CMm5IWmtnX25ZWXhtaWhHLWpOakZmN2tlVmJuS1ctQjBSR0V4WG1ueUdJMElRQmV6dVJiYzJKQ2V1YlpUSHNVQUdSTFBjQThTUTFBZFp6ZnZmXzdibUhfQmhKU0g3ZEVoTjZHS0tLTWRfZDZyT3pJbmpwa1pVZEVvdTVrWF96R3VDU29IVXZ4R3RvNFVSZHJ1aHFzTWxJLS13?oc=5",
       "publishedAt": "2026-12-08T14:35:38.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "AKK pipeline opens new gas, power investment opportunities",
+      "source": "The Sun Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTVNPWEFpNFMwWEx6MEM0Z0pMdmNkMEdrV0pRc3FsT3ZkMkdfOEtWd3ZhTGk2SDMwaGxYNTJORUdNVE9QZEZmU2FYeU9kS2NVZUVSMEwzOU4wd3VvUGJORUJyMkVWaHBmcHRDRDNHWGVEdUpYTmlrdFU1blVLNEtPYW1B?oc=5",
+      "publishedAt": "2026-12-08T00:55:55.000Z"
     },
     {
       "region": "World",
@@ -23,6 +65,13 @@
       "publishedAt": "2026-12-07T13:58:13.000Z"
     },
     {
+      "region": "World",
+      "title": "Renewables rapidly gain ground globally as COP31 ends without a fossil fuel deal",
+      "source": "primetimer.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVXNwQVR5MXlMYkRFWHEtVGFMNExIRjNxNTRObUszeUhkSkNRRm9wRFBFN21OeENwSDVuZXF3b2lUX1RyYTVvRnl6cWNMOFRzNXFKQjg3T3FfWVdKczJXNkZCczd2UnM0Vy0yN1VZQWYtZ09jS3VmUkdNSHZ2T1RHemNpUjN5aENOSVNSQ3J0YThUbnJDZlhzeVlUVC1TUTZiYW1pZzl3RWhxS1ZURXZnMlJR?oc=5",
+      "publishedAt": "2026-12-05T12:42:00.000Z"
+    },
+    {
       "region": "Africa",
       "title": "Energy and power",
       "source": "African Development Bank Group",
@@ -33,8 +82,15 @@
       "region": "World",
       "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
       "source": "PBS",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeXU2NUtiUko4ZGl3T3Rtc1lrWS1TRXZYclFqcm9NcHZYN3BVdFA5c0dlMGk2YmhWOG5fVGJNM19wdlZnU0c4UjlWQnl3TWQxb1RpNEdCYXJyLWJNY0V4aDN0em9Id1dSNTlEc3VkcTliWmNIT1hKS0dtM1U0Nm1sOWszXzJOYXdtUkV6b2Vwa3d6dG5LSXA4dndlSWdHN1UzWlVRYU1tbEx6b3lsUzNoeHJLNHnSAboBQVVfeXFMT2ViWkdwblN5LWlmazNlVDNYRzVSOGowYXVJdlhxUHRjeUNGTDNXSVNZQkdsbVVSMmJZVVYxemhQZVJOaGVsQlhtR2JUZ2w5Qm00Y2RRazN3QWNRVmVJTkZFSjEyQ3BpWEt6UlZuQjdYY2xUN0IxQVFXQUhkUXY5al9oZDJ0M1NzMWN6akY2WXB3LVlVUi1yTGduV1RrMWN6dDdnLTZJeF9ELU5JNzlFQi16bmxqc0hvb21R?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeXU2NUtiUko4ZGl3T3Rtc1lrWS1TRXZYclFqcm9NcHZYN3BVdFA5c0dlMGk2YmhWOG5fVGJNM19wdlZnU0c4UjlWQnl3TWQxb1RpNEdCYXJyLWJNY0V4aDN0em9Id1dSNTlEc3VkcTliWmNIT1hKS0dtM1U0Nm1sOWszXzJOYXdtUkV6b2Vwa3d6dG5LSXA4dndlSWdHN1UzWlVRYU1tbEx6b3lsUzNoeHJLNHk?oc=5",
       "publishedAt": "2026-12-04T17:59:19.000Z"
+    },
+    {
+      "region": "World",
+      "title": "Global renewable power surges past coal despite COP31 deadlock",
+      "source": "Dosya Haber",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQODJPbXA2UERhUWhBNUdWNFEzcExpcnhZQVd3Y2h3T3lXTDRqTGhZbWRQUGo0akFiV0J1NkxLeUxObldYTmpDYVV2MVNaSXB1M2RUdG5KSGtnWURjTkNtQlJEb1l4QWZ3WHFLWTctLUk2NGkxdjVrV1JhSjNneFc1ZmVRZWs5MGNfY2dQLU1raTVSWmlwTFhVUkxqZllOSXlDSU90WEJvT1I?oc=5",
+      "publishedAt": "2026-12-04T11:55:21.000Z"
     },
     {
       "region": "World",
@@ -220,6 +276,13 @@
     },
     {
       "region": "Africa",
+      "title": "South Africa’s renewable plants face a costly maintenance test",
+      "source": "Energize",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVUVLRmtkTFFzTjdkYXViQVRNRGZiYlIwT2I5ci1IZFUzTkh6YUtGYkFZVHlJUHJXQm1fSzA3ZVIxT3dMS01KM2txRUhTYVRNUmEyWjlNUXppVnE1Rnc1YnF6LU5QRmVxSHRZa25qQjk5cGl6SkphbXFpeDBNbHlkWUdFdXRhRG9PZ3U5XzkzUlpnV05hLUtEbQ?oc=5",
+      "publishedAt": "2026-11-24T08:00:00.000Z"
+    },
+    {
+      "region": "Africa",
       "title": "Eskom Green RFQ: Local renewable energy developers locked out",
       "source": "Moneyweb",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTGZXWG5MYzFIaTBGVWdyUzk4N3l5Si1LcElfT0ZtMDZzdFltRXdPcXdBcWE0bjA5cVRtNWxmVVBtR0VCbzY2YkJlbDlTY254WGNpc0NNLTJXZGdxRlU0dW1nSENPQ2NEX21Ba3Y1T0xrUGY4Sko4MkFXdWtjR0FWZnhiYWRmc3VKR1ozRW80d2xMb2h2X1NfbWNubG0ycXYxODFYVVcxa3pMZw?oc=5",
@@ -231,6 +294,13 @@
       "source": "MSME Africa",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdlNRYVdvUVliOXBvdDBnSFI2d0RFVG9vZDZVczVVVExPV0xBUkF6VmFkRUtVWlZKWXllMnBoWFhNNFVJaHFOM2tEUENUWHpWM2VXenJ2d0dFemdyQVNJTFI5V3l0d1JRTXFGSG9YZFZlTHprVl9QZVJHYm5uWEEzM2xpb3liaWs?oc=5",
       "publishedAt": "2026-11-23T08:59:45.000Z"
+    },
+    {
+      "region": "World",
+      "title": "Ammonia Fuel Market Size, Share, Trends| Growth Report [2034]",
+      "source": "Fortune Business Insights",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xMnp6VVh4Ym1LUUdqSkF6Q2N6a1NLYkhfbzVyQ252c2Y1cHZuQ2kxTlkzcUxBaTRwcHR0X1VFeEFvY0xacGhFemp1UkV6eDVPb0pLZTJIU29PYnFGYUVaUlVCNkM3cXVLX0RrUVlLQjZyWXMx?oc=5",
+      "publishedAt": "2026-11-23T08:00:00.000Z"
     },
     {
       "region": "Africa",
@@ -262,16 +332,16 @@
     },
     {
       "region": "Nigeria",
-      "title": "Africa’s solar boom shifts from mega-projects to small-scale systems - IEA",
-      "source": "Premium Times Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSmdXTXR0VDJrSnZHNDM0YlBpc1hCY2RYemhhU2VRWHVkUk5ORUxCYVB5T25LcGx6Rm5BeTZLY3VETV91dFVfSzNKcFhfck1oZWRxOHBtX1AzUEVRUkZzSU1TZURCZzZkT2lJMWVhcFdHZlFZT0o1Nkg3aERTUEZ1Y1JUMk1xdWNRRW1YVUhlWGRqYlVhLV9tQkxWX29abzdNeUFHQm5xMG1qUXVZNnlVMXR5Y1BSVW9KQlRHajR2R3Q2dEUwd1A1TVprNHNFeTZlWnhR?oc=5",
-      "publishedAt": "2026-11-20T16:21:28.000Z"
-    },
-    {
-      "region": "Nigeria",
       "title": "What Nigeria Should Demand at COP31",
       "source": "THISDAYLIVE",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkNoUEx0dWNPeDNLeHp0elgteHZGNUxLTFlDUFI0ak5WQ2d0TWFfQVVEczZpbU5JU2tIcHlac2E1NnNRbVNHaGM2WVI3a2dianJCdnNVeDQ4aXg3VS1NWEF4QURDNW9sTDR3R1pFcWdXbk5WOHk4eFRMWXZJRjV2Yw?oc=5",
+      "publishedAt": "2026-11-20T08:00:00.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "Africa’s solar boom shifts from mega-projects to small-scale systems - IEA",
+      "source": "Premium Times Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSmdXTXR0VDJrSnZHNDM0YlBpc1hCY2RYemhhU2VRWHVkUk5ORUxCYVB5T25LcGx6Rm5BeTZLY3VETV91dFVfSzNKcFhfck1oZWRxOHBtX1AzUEVRUkZzSU1TZURCZzZkT2lJMWVhcFdHZlFZT0o1Nkg3aERTUEZ1Y1JUMk1xdWNRRW1YVUhlWGRqYlVhLV9tQkxWX29abzdNeUFHQm5xMG1qUXVZNnlVMXR5Y1BSVW9KQlRHajR2R3Q2dEUwd1A1TVprNHNFeTZlWnhR?oc=5",
       "publishedAt": "2026-11-20T08:00:00.000Z"
     },
     {
@@ -311,6 +381,13 @@
     },
     {
       "region": "World",
+      "title": "COP31 unveils electrification package, mobilises billions in clean energy investment",
+      "source": "EnviroNews Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLUN6eC1GT01jM0VPRnRuMmJndEYtYmtKZWswdnhYUzQ3OXFCRW41TDVBQmdfRUlmRHlRX2k1eXVQN01xWVNtUzBXc285RWN4XzBOSlQ0ck1rNTlxazQxN3FUTzJyeDBnaUZOR1VLMk5QTm04eERvdDJ3REtJSlJMM0d4VjRnUnVIUm9fcVJxdF9jbnBMckY5UDVCc2RHWERiRVVmQjRBcUdLQkU3UncwRnAxMlZmRFRFMVE?oc=5",
+      "publishedAt": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "region": "World",
       "title": "Renewable Resources: The Impact of Green Energy on the Economy",
       "source": "Business.com",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbVdYM1FNb0Zrcm9rSlFQbmNpRHpNZExYekNhSWI1RDNIdElNbG5IdU5HVGRLbGFFRWRSZ1Z3dDNHNV82T3doeW9NTUk5VFdySWF6WlBmMFhjLWxNamp1MXdHS3A0VGJnbGRXclZDcVdIZ1N6NDN3T3JkSFYyN2F0bzBB?oc=5",
@@ -321,13 +398,6 @@
       "title": "Cross border power trade seen as key to unlocking Africa’s energy potential",
       "source": "Green Building Africa",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYnFVZVp1ZkxCb0thR1MyRHd6bnVIcXg5ZHB2QmdsVU1zSEdMZ2o1dWFyV3p1cGkzcFY1QjFEN2tLS2w5c3NDWktGbGk3bDNYMS1Ya0lCRjdPTmc1ampWcGt0cjFyeXdpZzFVQk1mX3dCVC1FR2s1S016Y3FVWTlvVU1vNnR3R2dock9tNVVEMFlScEVTeEM2cHRoTDNMYVBLdmRZbTBEb011eHgwQUJFMWxKYw?oc=5",
-      "publishedAt": "2026-11-19T08:00:00.000Z"
-    },
-    {
-      "region": "World",
-      "title": "COP31 unveils electrification package, mobilises billions in clean energy investment",
-      "source": "EnviroNews Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLUN6eC1GT01jM0VPRnRuMmJndEYtYmtKZWswdnhYUzQ3OXFCRW41TDVBQmdfRUlmRHlRX2k1eXVQN01xWVNtUzBXc285RWN4XzBOSlQ0ck1rNTlxazQxN3FUTzJyeDBnaUZOR1VLMk5QTm04eERvdDJ3REtJSlJMM0d4VjRnUnVIUm9fcVJxdF9jbnBMckY5UDVCc2RHWERiRVVmQjRBcUdLQkU3UncwRnAxMlZmRFRFMVE?oc=5",
       "publishedAt": "2026-11-19T08:00:00.000Z"
     },
     {
@@ -359,17 +429,17 @@
       "publishedAt": "2026-11-18T08:00:00.000Z"
     },
     {
-      "region": "Africa",
-      "title": "As energy supply concerns resurge, green energy is the only long-term hedge",
-      "source": "thenational.co.za",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMmVNSGRiZnkyUUJicm1JN2Raa0NZN3Y1WG1LMy1UUG8tU25McEx5cHN2UFloMTRKejUxM2J4Nndfc3ViekhmWmJqeUdfRmRqczNiSEhEajQ1N19COVJadzY2bWZTaGlPdGN3T2V6d1pYVzdxcXFGZWdjRWxQX21yNmkydlB3WG4yU1VhLWFtVTdqRFFsNndBMFdsRV93NnQya1NzT3dndDlOemNjNjhWVDlpV1FnVFBBcWJGZQ?oc=5",
-      "publishedAt": "2026-11-18T08:00:00.000Z"
-    },
-    {
       "region": "World",
       "title": "COP31: Ana Toni on the fossil-fuel transition roadmap",
       "source": "Eco-Business",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSzk0bnYzZm4yYzlIYjhtaFJnZUg1R05PSlVtREhRMlItWm9Id3dETHpxdUdXUENaZnJpZld2QmJUXzVETDVrcDY4MDdIdV9LUzZ2YkU1bVNCT2dHT2YxNmVvUldxNGZPNVhiZElHVkNtREl5cVR3MTVEYnJPbS1vWGV3MVBhcU9qQ25GRFkxcE4?oc=5",
+      "publishedAt": "2026-11-18T08:00:00.000Z"
+    },
+    {
+      "region": "Africa",
+      "title": "As energy supply concerns resurge, green energy is the only long-term hedge",
+      "source": "thenational.co.za",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMmVNSGRiZnkyUUJicm1JN2Raa0NZN3Y1WG1LMy1UUG8tU25McEx5cHN2UFloMTRKejUxM2J4Nndfc3ViekhmWmJqeUdfRmRqczNiSEhEajQ1N19COVJadzY2bWZTaGlPdGN3T2V6d1pYVzdxcXFGZWdjRWxQX21yNmkydlB3WG4yU1VhLWFtVTdqRFFsNndBMFdsRV93NnQya1NzT3dndDlOemNjNjhWVDlpV1FnVFBBcWJGZQ?oc=5",
       "publishedAt": "2026-11-18T08:00:00.000Z"
     },
     {
@@ -394,13 +464,6 @@
       "publishedAt": "2026-11-17T20:42:17.000Z"
     },
     {
-      "region": "World",
-      "title": "TERI Launches \"Energy Security and Multilateralism\" at COP31, Calls for a More Representative and Coordinated Global Energy Architecture",
-      "source": "TERI",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSW4tM2lEeXdRbmllRlJ5VENyVUQxdzhXYUFkTXV5SDFxRDNDeUQ0RXJOdDBCaFU0RmRscEF4VktHVDRpM2sxbHdOSEVnWE1SRE0xVTNJVTF2NllBanhQQlN0ZVZ4dWNoS1E5TzhuZlVmQ3pMQ1ZYb2R0SXllZUZMakxJazFpcDFqUVA3SWd3Tmk2WFUwNjFJX1lrbVN3bVNzYkQzRDJoMWYwWjRVSGVLTWhkTnhrZDBUU3pPMGU5UQ?oc=5",
-      "publishedAt": "2026-11-17T17:26:20.000Z"
-    },
-    {
       "region": "Nigeria",
       "title": "Experts urge more local content to unlock Nigeria’s $8.5 billion solar potential",
       "source": "Premium Times Nigeria",
@@ -415,6 +478,13 @@
       "publishedAt": "2026-11-17T09:55:15.000Z"
     },
     {
+      "region": "Nigeria",
+      "title": "Power costs threaten Nigeria’s race to attract data centre investment",
+      "source": "Businessday NG",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQkgwWktoQWk5LUpNXzNFMkM1NzZuSm5ZVlhPdjQyMjhKTUVWZjJ2ZXQ4YnQyLXVqREZTMUlYNkNoSDJEM1N2QjlNSjJzRElyQ2pDMW1sR0VHLVFDOHBOVHZBdEQtVm9tX3RKb3RXZ1RQcnAzREpMcWVxWDd4SjB3b19DcnRSaGpKeXphTTVQaV9TaEhOX1BxWHBzaUs5aEVpX2JQbUlkV2lndkpNcTFzX0hHdzNYaGFy0gG4AUFVX3lxTE9CSDBaS2hBaTktSk1fM0UyQzU3Nm5KbllWWE92NDIyOEpNRVZmMnZldDhidDItdWpERlMxSVg2Q2hIMkQzU3ZCOU1KMnNESXJDakMxbWxHRUctUUM4cE5UdkF0RC1Wb21fdEpvdFdnVFBycDNESkxxZXFYN3hKMHdvX0NydFJoakp5emFNNVBpX1NoSE5fUHFYcHNpSzloRWlfYlBtSWRXaWd2Sk1xMXNfSEd3M1hoYXI?oc=5",
+      "publishedAt": "2026-11-17T08:00:00.000Z"
+    },
+    {
       "region": "Africa",
       "title": "Adding wind to solar and batteries cuts the cost of firm renewable power almost everywhere, Ember finds",
       "source": "Green Building Africa",
@@ -422,17 +492,24 @@
       "publishedAt": "2026-11-17T08:00:00.000Z"
     },
     {
-      "region": "Africa",
-      "title": "JUWI South Africa appoints Guy Mottram managing director as company builds on 400 mw solar portfolio",
-      "source": "Africa Sustainability Matters",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRjdvRUNXVUxOT2V1Vi1hbW1rS2VsMzJuQ2dKSWtjNExoRmlwRnZmMlExaGVLWnhqeE1oOVZUN2JzbnNiSlAyRDNoSmI3Yi1FVUNSMmdTX1dnSGt4ZkdKeUZtcDRKNXExOU14R0FxTS1ya3ZVR0lnalg2YUczZnFvOGFnU3YwaFd5cklOZFUtd2N6U1l6V0NEWVVRWlRkTEM1eHhsYWFwNm5pckJ5cGxqUmxrTHlDNDMxc2diSEF1YkpMdkJKRWhSc3hfZVRETjNjRDVkNnRzX0M?oc=5",
-      "publishedAt": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "region": "World",
       "title": "New Energy World magazine",
       "source": "Energy Institute",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ISmhDaDJhcTctVFR6VTVodHBUMXdjb0pCWlIyVXVqcGNIWVlva3FxSUxVd0hrT1doNmNtbm92QTl4aWRzcDRZbmFFbGIyNm5aTmFTaDJjWDNTRkNqOUd6VnZ1YTNSdnRxc1lOT1NOLXd5Sy1kakE?oc=5",
+      "publishedAt": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "region": "World",
+      "title": "TERI Launches \"Energy Security and Multilateralism\" at COP31, Calls for a More Representative and Coordinated Global Energy Architecture",
+      "source": "TERI",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSW4tM2lEeXdRbmllRlJ5VENyVUQxdzhXYUFkTXV5SDFxRDNDeUQ0RXJOdDBCaFU0RmRscEF4VktHVDRpM2sxbHdOSEVnWE1SRE0xVTNJVTF2NllBanhQQlN0ZVZ4dWNoS1E5TzhuZlVmQ3pMQ1ZYb2R0SXllZUZMakxJazFpcDFqUVA3SWd3Tmk2WFUwNjFJX1lrbVN3bVNzYkQzRDJoMWYwWjRVSGVLTWhkTnhrZDBUU3pPMGU5UQ?oc=5",
+      "publishedAt": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "region": "Africa",
+      "title": "JUWI South Africa appoints Guy Mottram managing director as company builds on 400 mw solar portfolio",
+      "source": "Africa Sustainability Matters",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRjdvRUNXVUxOT2V1Vi1hbW1rS2VsMzJuQ2dKSWtjNExoRmlwRnZmMlExaGVLWnhqeE1oOVZUN2JzbnNiSlAyRDNoSmI3Yi1FVUNSMmdTX1dnSGt4ZkdKeUZtcDRKNXExOU14R0FxTS1ya3ZVR0lnalg2YUczZnFvOGFnU3YwaFd5cklOZFUtd2N6U1l6V0NEWVVRWlRkTEM1eHhsYWFwNm5pckJ5cGxqUmxrTHlDNDMxc2diSEF1YkpMdkJKRWhSc3hfZVRETjNjRDVkNnRzX0M?oc=5",
       "publishedAt": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -464,13 +541,6 @@
       "publishedAt": "2026-11-16T11:20:07.000Z"
     },
     {
-      "region": "World",
-      "title": "Ammonia Fuel Market Size, Share, Trends| Growth Report [2034]",
-      "source": "Fortune Business Insights",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xMnp6VVh4Ym1LUUdqSkF6Q2N6a1NLYkhfbzVyQ252c2Y1cHZuQ2kxTlkzcUxBaTRwcHR0X1VFeEFvY0xacGhFemp1UkV6eDVPb0pLZTJIU29PYnFGYUVaUlVCNkM3cXVLX0RrUVlLQjZyWXMx?oc=5",
-      "publishedAt": "2026-11-16T08:00:00.000Z"
-    },
-    {
       "region": "Nigeria",
       "title": "COP31 35-by-35 pledge offers Nigeria power investment opportunity",
       "source": "Punch Newspapers",
@@ -482,7 +552,7 @@
       "title": "Energy council seeks global partnerships to boost Nigeria’s energy access, reduce food wastage",
       "source": "Tribune Online",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR0R3cm1ibXF0V045eDhFVE9qeU1BcmNTY2lHalUtOGkxODR4anp5TkhwVUlfWTl6SDZmV1Z1ZWJQUnVjZUQzcHV4MW0yUS1mMmN5ZnRvenlWVlctR1dPU2hVaWNTNXFZVGJRb3JFWmxxR1JhNTRXVzBoWlljRzVNRUQwY1V1djZnYU9yZ3ZqSE1BQTczQ0g5bjd2MjJUR2VyYnJibm1zV3FobkpCNG1JRlN6T0NOejhERzlJbnlR?oc=5",
-      "publishedAt": "2026-11-15T08:31:30.000Z"
+      "publishedAt": "2026-11-15T08:00:00.000Z"
     },
     {
       "region": "Nigeria",
