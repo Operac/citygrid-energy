@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-14T20:53:56.140Z",
+  "updatedAt": "2026-12-16T00:22:46.215Z",
   "items": [
+    {
+      "region": "Africa",
+      "title": "South Africa solar and battery projects worth R20.4bn reach commercial close",
+      "source": "Energy News Network",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUV5cDlGNkZjYXhLa3VGYmdrQWJWY0wtTUFlaXlnTW5zZ2dWRHM3M2VwQ0xvRlNIUVhRbEhZWHNmVmpkXzhHSEp5WWtaQ0g2ZHo1WExWV1NBUnZrUERpTmZJNzR3SXNZU1g1YnVBVVloaENnemxkR2lmN01HUVBnZjgtOFBrN0xXUmtmcWY2ZF9BM2JoUDVmX0NMM3k?oc=5",
+      "publishedAt": "2026-12-15T18:33:45.000Z"
+    },
+    {
+      "region": "Africa",
+      "title": "Mercury solar power project, South Africa",
+      "source": "Engineering News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZm14bGoxZl90X1V1akdQSElyZGdDOXpud3FNckh3V2FYU2tuN2VvaFRxcDRoVXlOcThxaGxRT24xVEhaQmZqUWZWM1Z0bWdValBNdkpyVDJyaFh0U3lGSkdvNS1CcTYyNmtfUG9hRkp3SndJUzBGX25yVGhRd2E2LWNDWWF2bHRxaXJyMUpjaWNYeU5jRURlVw?oc=5",
+      "publishedAt": "2026-12-15T14:00:00.000Z"
+    },
+    {
+      "region": "Africa",
+      "title": "Noko solar power project, South Africa",
+      "source": "Engineering News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRlVENzdWMHN0SFl6LU1CVTBDTU9CbE5lU3JpazY4Nl9sWkU4OUpjakJiYVAtOHYzZ01fU0lhZzZIS1dLRTVLUUJuVW5QVjYxWG1COHpfX3pKc09SQmtYdHZGUlc4d21mVTY1NXVmNXBwZ0RXeXlXa1VsaU9ScU5pQmgxUXRsU3p3WTRrOXREblhvZjZq?oc=5",
+      "publishedAt": "2026-12-15T13:42:00.000Z"
+    },
     {
       "region": "Africa",
       "title": "South Africa Signs 1,040 MW of Solar and 200 MW of Battery Projects, Opens New Gas IPP Bid Window",
@@ -9,11 +30,25 @@
       "publishedAt": "2026-12-14T19:07:30.000Z"
     },
     {
+      "region": "Nigeria",
+      "title": "Outside The Grid: Solutions To Electrification Challenges In Underserved And Unserved Communities",
+      "source": "The Budgit Foundation",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU0ZhbFRZSlhzX0RlbHhtSTV3Z2xINUlkbXZzZlFEb0M3RWU4ZjZtemhnTHFaQUtOZ3BUcXpxZHZyZHRDSE9oNml1VWtERnkzeTQ0MkNGM0RlclJCZHNhRDBfOXozdllOT0k0Z2hiMGN4UlNVQnBobURCMldHd042d3pBSjhMcDcwQlY5TEZ5d2dSa3l1REhlUkFOVlpWOTdWS0hHdDVxd0hhNjBhTVNNWnBfckk4T0E?oc=5",
+      "publishedAt": "2026-12-14T12:37:35.000Z"
+    },
+    {
       "region": "World",
       "title": "IEA: 2027 Global Oil Demand to Remain Below 2025 Levels",
       "source": "Energy Digital",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRENoelVSdHlQTGRNUHR3cUVTS1Fvb3NmSVNYQVVIbVV1UW9KY0ttbDZNcXZ6RzVoZTFtaGN5cVpzLUNUMXVHU2tKNVdjaWxDT19BY2pxeUFWOXdkdV9HZ1hYZlA1RjdKOGc3ZzBHRGFUa1cwVFljYWwyTGhwbExPbjZWSzI4UXJtT2Vab193?oc=5",
       "publishedAt": "2026-12-14T11:48:16.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "AI and The Generator Republic",
+      "source": "Techeconomy",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VanVnV3hUeEF1Qk03YVI3ejJUQU1mSGdTMVJZTE1ob29iSmE2MXFkbFBVZnFObWN6MDJsbl9pcFZucUpFS3Y4UGhMN2JHUDVxMDRJQUkyT21uQTQ5VmhQU3VR?oc=5",
+      "publishedAt": "2026-12-14T08:00:00.000Z"
     },
     {
       "region": "World",
@@ -37,7 +72,7 @@
       "publishedAt": "2026-12-13T13:24:24.000Z"
     },
     {
-      "region": "Nigeria",
+      "region": "World",
       "title": "Africa’s energy problem isn’t a shortage of energy. It’s a shortage of systems",
       "source": "Business News Nigeria",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmJ5clEzVTUxRVZzMDF6RVMxX1UweWkzMVhSX3Z3eHZHMmhWQmZNMllVN0JKTk5iZnlOdlphekdWTHJJS05zUHZTZDJETmlKVkRYTFhURzduZV80QjF0WHJpa0x3akQxLVlYZ3BtT3EwSUdyNlBNWjRobHpsM0U5N2djS2JUbGZIOXZXamxxSmJrSW1tVWw5aElMS0FZZmhHeWo2SjN1WjVaMGJUM2dUUw?oc=5",
@@ -49,6 +84,13 @@
       "source": "THISDAYLIVE",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY2x3bkpJTVd6U3lKZnpHYTczTXZ4b19ySXp5RTFUd0pCbzN2ZHliV3VoVXk4MGZ5RWNLQ2RyV2V4TmRYMXFoOU5zN0N0TzE5b1J5Z2h4UEV1UW05TzhnTEwxUWhIS2FDOHRWeXhDRDZwWldqajlRcnJ2dU9pZlRscnJaMDlfSTFCX25vS2haWU5oNkMwNE9xb2ZHNDFnM1dGY3EzcnBEbl9za2lyeWprSVJldjBCajBjR3JaTEwzLUhFQQ?oc=5",
       "publishedAt": "2026-12-13T02:02:58.000Z"
+    },
+    {
+      "region": "World",
+      "title": "World to Add Less Clean Energy Capacity This Year, Renewables Agency Chief Says",
+      "source": "EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdGpYRlczdUprOWt4M29LZWYzTzNnZHV0dENtell4TFZGZ3lJV3RGVjhWMGVwX3huNzdMMnI5NHBCMFhHb1pUNHBRZU1sRHpybVRlLXY3SWhZbUNhSG10djZkYmF3bFU3dkx6NEFJeHJUSXNGZkZEYmtOMzQ2WmJRS1pNU2F3XzJQanJSbVd4SUpic1g2MVZ5VGRHR2JBZFh3QWNZaU9pdjhlR1RMaXc?oc=5",
+      "publishedAt": "2026-12-11T23:22:10.000Z"
     },
     {
       "region": "World",
@@ -149,6 +191,20 @@
       "publishedAt": "2026-12-07T13:58:13.000Z"
     },
     {
+      "region": "Nigeria",
+      "title": "Energy Transition for Nigeria Amid the US-Iran War",
+      "source": "The Budgit Foundation",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5INEJNcTdqZmlRMlhXOE9seGJIRjZTRm0zUjk3RFpPVUdYOXF2RkpUSHJkallwZGFLcFB4Vmg1aHBTakFkX2hwNE1nVWRZVlFhUTU5MWRfQ0wxTm1uanhKeXB5cG1VYkgzN193R2ZtZkI5LXBUNi1DQnN3?oc=5",
+      "publishedAt": "2026-12-07T11:54:53.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "Households in Nigeria ditch fuel-powered generators for solar, saving an average of $27 a month",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0pHcUk0RTRQOEtvd2tsdXE2TlVSeEk4cDBPM3FBdzJld2d0N1dxODdHb3BpUUkzWDRaYUdYVWFZZDMwTXQzRlliVFdidFlGVDd2amNnSHBkd2JpdUlKRDM5TGhjQ3N0ZmtGX1NWNTRDMTJUZUVBY0txNWNXWnRqNHJ2S0pVdml5OVJTNElWVWVxOGtkN01UcElR?oc=5",
+      "publishedAt": "2026-12-07T08:00:00.000Z"
+    },
+    {
       "region": "World",
       "title": "Renewables rapidly gain ground globally as COP31 ends without a fossil fuel deal",
       "source": "primetimer.com",
@@ -181,6 +237,13 @@
       "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
       "source": "PBS",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeXU2NUtiUko4ZGl3T3Rtc1lrWS1TRXZYclFqcm9NcHZYN3BVdFA5c0dlMGk2YmhWOG5fVGJNM19wdlZnU0c4UjlWQnl3TWQxb1RpNEdCYXJyLWJNY0V4aDN0em9Id1dSNTlEc3VkcTliWmNIT1hKS0dtM1U0Nm1sOWszXzJOYXdtUkV6b2Vwa3d6dG5LSXA4dndlSWdHN1UzWlVRYU1tbEx6b3lsUzNoeHJLNHk?oc=5",
+      "publishedAt": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "region": "World",
+      "title": "Renewable power generation overtakes coal for first time in over a century",
+      "source": "联合早报",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYVZGUU8yT1lYekplTl93dnZDdHF3RVFsRHR5M1F5bndPak1iamk2S2RMSnNSd2cyYnhtYmFkUWcyTDE1cUdiQy1tSEN5RHMxWFo2Y2drOVlxUXRIbFVFZU4wMm1NMkFsS2pEQ3A2QVowQThmamxDUG94RUEwelpQS2dSdkw4YTE2bnhzbi11aERVOUlpeTV4TDNpb0I0UU5QcnFObHJJRWg?oc=5",
       "publishedAt": "2026-12-04T08:00:00.000Z"
     },
     {
@@ -275,18 +338,25 @@
       "publishedAt": "2026-12-01T10:18:51.000Z"
     },
     {
+      "region": "Nigeria",
+      "title": "A nation in darkness cannot industrialise",
+      "source": "Punch Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sTnJVajQxQWZDSWlQVkF4dHpvT2lSRTd1SG95YXdMbEtoT3R5VDloeng1RlU3eE1Vd01MX1czQVJhYW5GWmZRR0NBbGxBeVd0TzBCQkhaWFRTTmF3X3d6MDlFMVBocWh3TjFNRC1fUQ?oc=5",
+      "publishedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
       "region": "Africa",
       "title": "Saisir l’instant: the renewables opportunity for Senegal’s economic growth and green industrialisation",
       "source": "Zero Carbon Analytics",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYm1nRUNZcW9NUWhOd0xfYmFiUjFzVzBzM2JMSjd4cnFPTFNQLUcxbV93MTB4dzlRbkNmbkd6SHRLTFZfTGlmYVBOWmdHeEw4dXQ4bF9fOUhSNGoyLUE2QlhodTcwaDI3WWcydlBrMGhIRDItOTZGVFNzUm1mLWV2Z2ZGSVV6U0FvOWZRN2RaY2d2dlJxaENObDNRamFjUW1OemVBOGhQdVJnRXJyd1dDYQ?oc=5",
-      "publishedAt": "2026-11-30T15:15:49.000Z"
+      "publishedAt": "2026-11-30T08:00:00.000Z"
     },
     {
       "region": "Africa",
       "title": "Daystar Power sale hands Elektron 150MW of West African solar from Shell",
       "source": "Energy News Network",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNFBWZTNYRnBsYmZhYXktdmZhc0lGRFVhc3gtbmtxYmRWMlVJZG5MV3VHOVNDRWhHR0R1LU5OdXBPTkJrdTF5TXZ4UGtvS3dJZ0xhZTl4ZWdRaVpiNHU0VXdkWnpmQXRrazNnSUotU0EwWnBHSUtLdUllTXdNcmZqd0ZSeHBQb1RBMVhRdzl3NnE?oc=5",
-      "publishedAt": "2026-11-27T12:21:42.000Z"
+      "publishedAt": "2026-11-27T08:00:00.000Z"
     },
     {
       "region": "Nigeria",
@@ -301,13 +371,6 @@
       "source": "New African Magazine",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU0Fwc3NMMlVRekxzYmNlUjlQWDVfdFpZeHV1SHF2S1dKZGk2MnZ1LTZzenRsNXF3U05TWnRHMmdfOTBidWVrTUdGcllSTEcxc3lscDhBRGYyWVNYYWxQSWNlbzlTUzNYb2lXNmwzSHM1WXByVzc4N2dIbVlQbTFnaU1DMFhXcW1oSERyT0lKSmQ4YXZ1Z1I0OWR2NldHbmJsSFBrZkNB?oc=5",
       "publishedAt": "2026-11-26T23:07:57.000Z"
-    },
-    {
-      "region": "Nigeria",
-      "title": "A nation in darkness cannot industrialise",
-      "source": "TheCable",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lNmtyRjNPTFJwY1ZxRGZrQXNjR1VfZlhSNHgzS1BsWDZSNnNiMGsxczRUN2k1OEptdjBONk40WUxWblBFeEZIMFBnV0hmMV9rTGtsLUsxOGFCLWNWMi1CRS1aaVNZTWRLWHZFR1JRaW5ETHZl?oc=5",
-      "publishedAt": "2026-11-26T17:49:00.000Z"
     },
     {
       "region": "Nigeria",
@@ -360,13 +423,6 @@
     },
     {
       "region": "Nigeria",
-      "title": "Outside The Grid: Solutions To Electrification Challenges In Underserved And Unserved Communities",
-      "source": "The Budgit Foundation",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU0ZhbFRZSlhzX0RlbHhtSTV3Z2xINUlkbXZzZlFEb0M3RWU4ZjZtemhnTHFaQUtOZ3BUcXpxZHZyZHRDSE9oNml1VWtERnkzeTQ0MkNGM0RlclJCZHNhRDBfOXozdllOT0k0Z2hiMGN4UlNVQnBobURCMldHd042d3pBSjhMcDcwQlY5TEZ5d2dSa3l1REhlUkFOVlpWOTdWS0hHdDVxd0hhNjBhTVNNWnBfckk4T0E?oc=5",
-      "publishedAt": "2026-11-24T12:21:41.000Z"
-    },
-    {
-      "region": "Nigeria",
       "title": "Shell sells Daystar power to Elektron energy as West Africa’s C&I solar market expands",
       "source": "Africa Sustainability Matters",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN0F1dFZDemw1M0pZZ3hKSkk5WHZpdkdpejdUMUM4SkxCT0t2ZVA1cGREOHEtQjVrMm1UNnZlZUtpWnRNVkdMMGxRcTJRTXowTmRqYk1BOHBxQ21jbExtNVFCMTZ2RnpsbHdrMF9GczFOem43SVZrelRoVXY2dl9RQl9FWGd4X1prSTRtbXlEUjFHYzhmRkkwUGRWVnpJOEFHa1JlNlJqNC10elFubWRVT0JnSzBMRU43WVZIZ2o1c1NCX00?oc=5",
@@ -377,6 +433,13 @@
       "title": "South Africa’s renewable plants face a costly maintenance test",
       "source": "Energize",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVUVLRmtkTFFzTjdkYXViQVRNRGZiYlIwT2I5ci1IZFUzTkh6YUtGYkFZVHlJUHJXQm1fSzA3ZVIxT3dMS01KM2txRUhTYVRNUmEyWjlNUXppVnE1Rnc1YnF6LU5QRmVxSHRZa25qQjk5cGl6SkphbXFpeDBNbHlkWUdFdXRhRG9PZ3U5XzkzUlpnV05hLUtEbQ?oc=5",
+      "publishedAt": "2026-11-24T08:00:00.000Z"
+    },
+    {
+      "region": "Africa",
+      "title": "Eskom Green RFQ raises concerns for South African developers",
+      "source": "Energize",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTTdIZUV4U05GX2lYZDdCUHduNmw0Z3Jzam9ya2pud1FCMWZzdTNKczB1VHd5TGFZMkMtNXFac2hiYzZLeld1MVNMeTQ0eUJqRGZUSVNfRnVKSE9ubm5EZnItVmc0TWlJWHRiUEhVTE9ETTJ5cWx1YjNlYUVkQjBBUEZpelJwSTlRT1l2UFpYYmROLUJMRWtZZjd6ZHE2QnZvVTcxejAzVWhJUmwyaVVaTDNBNzl6cENRWUs5WkhjWQ?oc=5",
       "publishedAt": "2026-11-24T08:00:00.000Z"
     },
     {
@@ -392,6 +455,20 @@
       "source": "MSME Africa",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdlNRYVdvUVliOXBvdDBnSFI2d0RFVG9vZDZVczVVVExPV0xBUkF6VmFkRUtVWlZKWXllMnBoWFhNNFVJaHFOM2tEUENUWHpWM2VXenJ2d0dFemdyQVNJTFI5V3l0d1JRTXFGSG9YZFZlTHprVl9QZVJHYm5uWEEzM2xpb3liaWs?oc=5",
       "publishedAt": "2026-11-23T08:59:45.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "Nigeria’s electricity crisis: Enough of excuses; Nigerians deserve reliable power",
+      "source": "Business News Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLWQ0QjNQRmNJbllXUFg3NXZ3RkdFSUN3ckJDRjVJSHlNM21iRHhaWmE2UEVhUm5CYklMMng5NUgtamdzTWx5b3pNRFV1cWZ5NTBQVFAwOUMtVmZzTUE4ZFNPdkxzcnZQMXB2Sm1xV0x6VEpOWTFLYjV4ZTJFcHgzRENsMWpNQkI1cktMQ3pQWUtvZWJaa1Fabk0wX3lxS0VFWEtENzdkMXdYaDNSaUZTWHJRVlVUdS1kc1E?oc=5",
+      "publishedAt": "2026-11-23T08:00:00.000Z"
+    },
+    {
+      "region": "World",
+      "title": "COP31: Will the Push for Electrification Survive the Collapse of Climate Talks?",
+      "source": "PassBlue",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMUx0bjA2eHBQa3Qzd2VPek1Kb2R4ZkFhcWZ0MENnSFl2WFVSV2JtdUp5T0F4Yk5HdjAzZHBhR2FpOTF6WTZRQUsxZzc5azZRQU9QQ1R0N19XLUJzTzBuRWlVa0VKZTVveWlnN214UU1ZZ3VvcW9ZMER2V2pqTHAtbGIxYkMtcVhKUVdraENUV3dxZ1N3anIwMXhJMUlVSExvSVNKODJ5ZktyRERaaEtB?oc=5",
+      "publishedAt": "2026-11-23T08:00:00.000Z"
     },
     {
       "region": "World",
@@ -427,13 +504,6 @@
       "source": "African Energy",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQnVrTDdLd3Z2RkNnSDZTMExJNUFxczVPTVI0SkYxdXdrVFkza0drZGs4dENxOHFNb3VqOG9rLVFYNXY0Zll2dmh3N0hWUkllM3hxSGhJSnZSaWl3b2dxczhGMWpRVEE2eVNsNDhiTEdjUG1UQkxNYXJXNUNLVnpPLUUxMi1iUm8zSjZaX2ZoMC1FM2NiVkNLTzA2S21JRXZZSFlDOXo0WHdhSHVVaWxuMThCaw?oc=5",
       "publishedAt": "2026-11-22T14:40:42.000Z"
-    },
-    {
-      "region": "Nigeria",
-      "title": "Nigeria’s electricity crisis: Enough of excuses, Nigerians deserve reliable power",
-      "source": "TheCable",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcFJ4NE14N20ySzdZS3d3Mm1EZWlmQkpXbkRROWdLMTZLWmhQeWF0dkFXYk9jeDZOTG9pSVM0T0puVkxrQVNrMnRRRF91TERTSE5iV25NNlg3LWVicFgtbGF0R2VGOWRCYTNsUjh6NU1hbWFsaEJNVEFPZHZYTmQtUmYySEJkV1JOXzNRREFXUjlsbEhPcnI1THFkZWwzNTZRaGhYLTd3?oc=5",
-      "publishedAt": "2026-11-22T08:00:00.000Z"
     },
     {
       "region": "Africa",
@@ -520,6 +590,13 @@
       "publishedAt": "2026-11-18T12:27:39.000Z"
     },
     {
+      "region": "World",
+      "title": "COP31: Ana Toni on the fossil-fuel transition roadmap",
+      "source": "Eco-Business",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSzk0bnYzZm4yYzlIYjhtaFJnZUg1R05PSlVtREhRMlItWm9Id3dETHpxdUdXUENaZnJpZld2QmJUXzVETDVrcDY4MDdIdV9LUzZ2YkU1bVNCT2dHT2YxNmVvUldxNGZPNVhiZElHVkNtREl5cVR3MTVEYnJPbS1vWGV3MVBhcU9qQ25GRFkxcE4?oc=5",
+      "publishedAt": "2026-11-18T08:00:00.000Z"
+    },
+    {
       "region": "Africa",
       "title": "JUWI South Africa’s R6bn solar programme passes to new MD Guy Mottram",
       "source": "Energy News Network",
@@ -531,13 +608,6 @@
       "title": "EU Moves to Fast-Track Renewables as Oil Import Costs Soar",
       "source": "Crude Oil Prices Today | OilPrice.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQclREXzBVd1JCYzBFdlRxd1ZkRXNudEpHanRhRTNfMmNjVWo4LVV6Mi12Tk9xZklmaE5GR3Bna3RVaUpvOXhLaUdlaTBGdGhtd0ZsSmpndWNCNDJlTDVBdkVpdkdSYjh3eHIwTlNnQnR4V3RqbG1LZkh0Njd4YWxxbjZocmkydnF0SVlqc2paWjlWWlZWVGtqZEhiTnBjdHl5UFpoOE9zMlktdEpzY3JMZFY5N3LSAboBQVVfeXFMTkpaMnRtZC10X0ExSkVoZHFvVW5rMHJaQjJKR3A2VFVadldyeHBYRXNWYm94MG93LUFuWWFra2pmLWk4VXpDaXAyR040QUw2T2ZkT0tNR3dCQkpBWkIyVDlQeUs3SzZkeDd6UEZwQjNZcDl4cUVqcGcwQWZ5bzcxTFhCVDBLQjRwSU9IN1JDSmUxRjg3by1Kdm1rTVJXeEREa0FDRElBR2g2VmpZaWJVRnNZT2tzdGRNWXd3?oc=5",
-      "publishedAt": "2026-11-18T08:00:00.000Z"
-    },
-    {
-      "region": "World",
-      "title": "COP31: Ana Toni on the fossil-fuel transition roadmap",
-      "source": "Eco-Business",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSzk0bnYzZm4yYzlIYjhtaFJnZUg1R05PSlVtREhRMlItWm9Id3dETHpxdUdXUENaZnJpZld2QmJUXzVETDVrcDY4MDdIdV9LUzZ2YkU1bVNCT2dHT2YxNmVvUldxNGZPNVhiZElHVkNtREl5cVR3MTVEYnJPbS1vWGV3MVBhcU9qQ25GRFkxcE4?oc=5",
       "publishedAt": "2026-11-18T08:00:00.000Z"
     },
     {
@@ -583,6 +653,20 @@
       "publishedAt": "2026-11-17T09:55:15.000Z"
     },
     {
+      "region": "Nigeria",
+      "title": "Addressing the electricity challenge",
+      "source": "The Sun Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FdTZENTB1MHZCa3pEWmFkcDFDWndZTXZwV1UyczNIby1WbmluWFlOalFjM1NnSGJTZTdhWEZ4eGhMeWZhOHk3Q0R3a0x2RTZDTi1yb2ZNbjdHSmh1Y0htQ3p5OGNHQQ?oc=5",
+      "publishedAt": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "region": "Africa",
+      "title": "Adding wind to solar and batteries cuts the cost of firm renewable power almost everywhere, Ember finds",
+      "source": "Green Building Africa",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN2Z4MG1sallkN2JrSWhzN0F4dmZhSXhoT3RCdnFHaHlmMl96QVdxZnMzaUppMVVOZlItYm53VGNFRlQweUF4Y0pqMjRQaFlJRURLLTlJM2IyRkdNVHQ5eHVqTExYZjdmejlhV2VkSlEtenNBQzIwbkEwVE9ianVQZHJRWjRzTGVEbE1iQVNaN1dHNktLWWhQajBmWDlCYU5BSlNxX3ZhdTlRbjhNdzg4TUVWaFdXN211TWdFREtwM3VBU1Fsbmk1RmxBTVQwZXRzMDc3TnotTm8?oc=5",
+      "publishedAt": "2026-11-17T08:00:00.000Z"
+    },
+    {
       "region": "World",
       "title": "New Energy World magazine",
       "source": "Energy Institute",
@@ -605,23 +689,9 @@
     },
     {
       "region": "Africa",
-      "title": "Adding wind to solar and batteries cuts the cost of firm renewable power almost everywhere, Ember finds",
-      "source": "Green Building Africa",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN2Z4MG1sallkN2JrSWhzN0F4dmZhSXhoT3RCdnFHaHlmMl96QVdxZnMzaUppMVVOZlItYm53VGNFRlQweUF4Y0pqMjRQaFlJRURLLTlJM2IyRkdNVHQ5eHVqTExYZjdmejlhV2VkSlEtenNBQzIwbkEwVE9ianVQZHJRWjRzTGVEbE1iQVNaN1dHNktLWWhQajBmWDlCYU5BSlNxX3ZhdTlRbjhNdzg4TUVWaFdXN211TWdFREtwM3VBU1Fsbmk1RmxBTVQwZXRzMDc3TnotTm8?oc=5",
-      "publishedAt": "2026-11-17T08:00:00.000Z"
-    },
-    {
-      "region": "Africa",
       "title": "JUWI South Africa appoints Guy Mottram managing director as company builds on 400 mw solar portfolio",
       "source": "Africa Sustainability Matters",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRjdvRUNXVUxOT2V1Vi1hbW1rS2VsMzJuQ2dKSWtjNExoRmlwRnZmMlExaGVLWnhqeE1oOVZUN2JzbnNiSlAyRDNoSmI3Yi1FVUNSMmdTX1dnSGt4ZkdKeUZtcDRKNXExOU14R0FxTS1ya3ZVR0lnalg2YUczZnFvOGFnU3YwaFd5cklOZFUtd2N6U1l6V0NEWVVRWlRkTEM1eHhsYWFwNm5pckJ5cGxqUmxrTHlDNDMxc2diSEF1YkpMdkJKRWhSc3hfZVRETjNjRDVkNnRzX0M?oc=5",
-      "publishedAt": "2026-11-17T08:00:00.000Z"
-    },
-    {
-      "region": "Nigeria",
-      "title": "Addressing the electricity challenge",
-      "source": "The Sun Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FdTZENTB1MHZCa3pEWmFkcDFDWndZTXZwV1UyczNIby1WbmluWFlOalFjM1NnSGJTZTdhWEZ4eGhMeWZhOHk3Q0R3a0x2RTZDTi1yb2ZNbjdHSmh1Y0htQ3p5OGNHQQ?oc=5",
       "publishedAt": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -1463,13 +1533,6 @@
       "source": "Bizcommunity",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQczlqREVfWk1CaWVWSm5FeHh1c1NBcElBWHR5NGd5dmVpaFpzUDFDMDlVQWdpVEc0YnRJRUdvVmdFZGdzWDNBQk9xZEZSUW9TcnF4UDJCa0l3cXNobXFYNHEyd0xoOEdZVFNSSDlLMFpQQzRtZmtvblRyVER5QjJGeTFmaGpGM2pTQVhVUV95aWVGdWYyYlU1UGtUQ0F5UWhTaFFxdWZLMkNpd255?oc=5",
       "publishedAt": "2026-10-22T10:42:45.000Z"
-    },
-    {
-      "region": "Nigeria",
-      "title": "Energy Transition for Nigeria Amid the US-Iran War",
-      "source": "The Budgit Foundation",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5INEJNcTdqZmlRMlhXOE9seGJIRjZTRm0zUjk3RFpPVUdYOXF2RkpUSHJkallwZGFLcFB4Vmg1aHBTakFkX2hwNE1nVWRZVlFhUTU5MWRfQ0wxTm1uanhKeXB5cG1VYkgzN193R2ZtZkI5LXBUNi1DQnN3?oc=5",
-      "publishedAt": "2026-10-22T07:00:00.000Z"
     },
     {
       "region": "Africa",
