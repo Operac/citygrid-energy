@@ -1,12 +1,68 @@
 {
-  "updatedAt": "2026-12-17T10:58:02.740Z",
+  "updatedAt": "2026-12-18T10:33:31.602Z",
   "items": [
+    {
+      "region": "Nigeria",
+      "title": "Nigeria Gets $400m AfDB Loan to Expand Solar Power to 7.5 Million Nigerians",
+      "source": "Legit.ng",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNHVwaHpMVE1VM1VTZE1RSVlOaDhRa3lNWGpJTGplVkRuOFB1UGM4ckhjTjhVeDhKX0Z5XzlnWGxpNXY5bkk2SEF1d1loR1drMjFNeF9kU253X0JjZmVqWnhIVXYyT1YyOGotbjU1dnJLalkyTlh0ZU9wWDM1UkQyMTdVc1puY01RUE9Xd2sza2o3VWtKVUVMNmZRTDNhaGhIVy01cVRuRFg5Z3NDTS05OGNhTmpldU0?oc=5",
+      "publishedAt": "2026-12-18T07:48:19.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "Grid Collapses Force Nigerian Businesses to Pay Twice for Electricity, LCCI Warns",
+      "source": "Techeconomy",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTVhZSGp2VzNzMmJ6aUI3U19DNnVUT2x0YmNFaUgxajNMTzBpcWtjRkdVdEQtWWt6WTYwV2NSWm04cUNMTVAwYXZlWmxZN1hwQ2VzREs1Z01XVWxnLU9YazRFcldVblZjYXZtYnUyd2pJUmlHam5kVURSRUgzU1dGMVdBRUlhUFBk?oc=5",
+      "publishedAt": "2026-12-18T05:37:25.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "National Grid Collapses Second Time in 24 Hours, Throws Nigeria into Darkness",
+      "source": "THISDAYLIVE",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV2tWVldaRzFWUDhINTYwQUpwWGhRTHA0b2NMN1VKUXpPX1pHZnhYT0ZvMmRsVzFxU0hRdXZWVjM5YUlWMm9fTVg3elRINmdPQmRCY1hEZzJpc3RuQVYtUG13b2Fvc2hQUDFxOTE3LVhBQ2JoMjBhaHNKQ1hTdnRDMm15TFNfcDZjaU95VmRFeDdqa3dheDcxckVtUHJkSWljWW1ZeVVvZ0VJaC01cE5qRHYtM0lkMjQ?oc=5",
+      "publishedAt": "2026-12-18T02:58:09.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "The Unexpected Solar Champions of 2026: Romania, Nigeria and the Philippines",
+      "source": "Centre for Research on Energy and Clean Air",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJSk9rTENILUNxTzJjVVZwZjU0bzNBU2JNZmlrajZFVlQ0ZVhjU0VmZS15SzRrdlhKZk5HQmJwYnQ1SUEwOXBTbTljTVpRMVhlazE0LXZHUktQYk40Z3Y0b1JNSWZ1aGxHcEh2VVNlWS05Mm8?oc=5",
+      "publishedAt": "2026-12-18T01:00:00.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "LCCI seeks investment in power infrastructure to curb grid collapses",
+      "source": "Galaxy Television",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONFNvS0ZaajJ1Y0RENVZHNllJWkRBblAycmc1SXFERTcyM0J0YXJtMnM5dE9yTlhzQ2RlbkdFT1dJZFQ4ZlgwbGY1NXFWTm5NY1B0SlBmUy1aQ3VTMjJETGluaG8wWVFaNzRlU1VRWjVMN181WlZQWVJpZldMcTJJcmtoUFZZbUE0UTJVeGxQLTdaUk1QM2lMcU50aDUyMHJxTjE2U3JNaFA1QXRZWEt5dA?oc=5",
+      "publishedAt": "2026-12-17T21:06:37.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "Nigeria blackouts: National grid collapse leaves millions without power",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmRzB4SVpmSTNoRG8wcWVCcHc5OFo1d2dzWVFzRGZ2N1M2VmFCMm1xR05CU0xsdm5sdUp1UUFWY3gtWmhvWDYzYVZrQldHMXVza0s3OHpwLUs5bWc?oc=5",
+      "publishedAt": "2026-12-17T17:46:04.000Z"
+    },
+    {
+      "region": "World",
+      "title": "World to Add Less Clean Energy Capacity This Year, Renewables Agency Chief Says",
+      "source": "EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdGpYRlczdUprOWt4M29LZWYzTzNnZHV0dENtell4TFZGZ3lJV3RGVjhWMGVwX3huNzdMMnI5NHBCMFhHb1pUNHBRZU1sRHpybVRlLXY3SWhZbUNhSG10djZkYmF3bFU3dkx6NEFJeHJUSXNGZkZEYmtOMzQ2WmJRS1pNU2F3XzJQanJSbVd4SUpic1g2MVZ5VGRHR2JBZFh3QWNZaU9pdjhlR1RMaXc?oc=5",
+      "publishedAt": "2026-12-17T14:53:04.000Z"
+    },
     {
       "region": "Nigeria",
       "title": "Nigeria blackout: National grid collapse leaves millions without power",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmRzB4SVpmSTNoRG8wcWVCcHc5OFo1d2dzWVFzRGZ2N1M2VmFCMm1xR05CU0xsdm5sdUp1UUFWY3gtWmhvWDYzYVZrQldHMXVza0s3OHpwLUs5bWc?oc=5",
       "publishedAt": "2026-12-17T09:33:39.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "AfDB Approves $400M Loan to Bring Solar Power to 7.5 Million Nigerians",
+      "source": "Dabafinance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXhxZVJUT1RlNXhmSUJ2aFhUMnByNlJFX3JjYzFmUmswd0dmVGdaaGJSTncyZzFITWdMbmVDZEFDTzVKQzZSWVdVOC1jNWE4eGxuVGtyaE5IdzlXQUVja2dIY2M1QkNMZDBpY2hUV3FNMmhHYWV1bTI3SEZsM3FFUHByTmVzUmpPUDVxbzdCSS1jQzBCUGxnWkNXZGNEZV92andr?oc=5",
+      "publishedAt": "2026-12-17T06:12:00.000Z"
     },
     {
       "region": "Africa",
@@ -28,6 +84,13 @@
       "source": "Engineering News",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRlVENzdWMHN0SFl6LU1CVTBDTU9CbE5lU3JpazY4Nl9sWkU4OUpjakJiYVAtOHYzZ01fU0lhZzZIS1dLRTVLUUJuVW5QVjYxWG1COHpfX3pKc09SQmtYdHZGUlc4d21mVTY1NXVmNXBwZ0RXeXlXa1VsaU9ScU5pQmgxUXRsU3p3WTRrOXREblhvZjZq?oc=5",
       "publishedAt": "2026-12-15T13:42:00.000Z"
+    },
+    {
+      "region": "World",
+      "title": "Global Energy Jobs Reach 78.2 Million as Renewable Power, Electrification and India Drive Employment Growth",
+      "source": "GreentechLead",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSXo0Uk9faU1LRUFaTDNkd3JEM0xOZGtkaDNyOUpMM2o1MjJ5Y01YNk93M0l4N0lqS0Q2dEZSYThHcXVHV1ItVFRjbFc2VDk3X2VBYlBEekstSGdJWGVGb19XZ3A5NGZEMDNZU1ZZQXJ1TXJXakNRT1RXanNIVjVPbHg5aEpMcG9BNUZCSDljcU5Kcm8tOGYzbm9PLVZYTmdOcGc?oc=5",
+      "publishedAt": "2026-12-15T05:58:12.000Z"
     },
     {
       "region": "Africa",
@@ -93,7 +156,7 @@
       "publishedAt": "2026-12-13T13:24:24.000Z"
     },
     {
-      "region": "World",
+      "region": "Nigeria",
       "title": "Africa’s energy problem isn’t a shortage of energy. It’s a shortage of systems",
       "source": "Business News Nigeria",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmJ5clEzVTUxRVZzMDF6RVMxX1UweWkzMVhSX3Z3eHZHMmhWQmZNMllVN0JKTk5iZnlOdlphekdWTHJJS05zUHZTZDJETmlKVkRYTFhURzduZV80QjF0WHJpa0x3akQxLVlYZ3BtT3EwSUdyNlBNWjRobHpsM0U5N2djS2JUbGZIOXZXamxxSmJrSW1tVWw5aElMS0FZZmhHeWo2SjN1WjVaMGJUM2dUUw?oc=5",
@@ -112,13 +175,6 @@
       "source": "THISDAYLIVE",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY2x3bkpJTVd6U3lKZnpHYTczTXZ4b19ySXp5RTFUd0pCbzN2ZHliV3VoVXk4MGZ5RWNLQ2RyV2V4TmRYMXFoOU5zN0N0TzE5b1J5Z2h4UEV1UW05TzhnTEwxUWhIS2FDOHRWeXhDRDZwWldqajlRcnJ2dU9pZlRscnJaMDlfSTFCX25vS2haWU5oNkMwNE9xb2ZHNDFnM1dGY3EzcnBEbl9za2lyeWprSVJldjBCajBjR3JaTEwzLUhFQQ?oc=5",
       "publishedAt": "2026-12-13T02:15:09.000Z"
-    },
-    {
-      "region": "World",
-      "title": "World to Add Less Clean Energy Capacity This Year, Renewables Agency Chief Says",
-      "source": "EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdGpYRlczdUprOWt4M29LZWYzTzNnZHV0dENtell4TFZGZ3lJV3RGVjhWMGVwX3huNzdMMnI5NHBCMFhHb1pUNHBRZU1sRHpybVRlLXY3SWhZbUNhSG10djZkYmF3bFU3dkx6NEFJeHJUSXNGZkZEYmtOMzQ2WmJRS1pNU2F3XzJQanJSbVd4SUpic1g2MVZ5VGRHR2JBZFh3QWNZaU9pdjhlR1RMaXc?oc=5",
-      "publishedAt": "2026-12-11T23:22:10.000Z"
     },
     {
       "region": "World",
@@ -202,7 +258,7 @@
       "title": "The Cost of Waiting: Why Nigerian Business Leaders Are Locking In Their Energy Future Now",
       "source": "Nairametrics",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOUVpTFJERmVlMlYxbmhISGl0VFljZldacW52WlVYTnJqZUlGa1NONjJnX2VSY2V1NXUtdWNJQW94ZlRmQ2RRUzdtQmJHb3pKRVF2TnMyWm9WWm03ZmpvSzdhNzJieDRxZWplMjZRWDBpZTREZ0NKX3doUkNPX0FmY1ZxYklaZkJFeWRoUkJLWGdhWWs1R0lMQnRVZEwtaUJCOTJxS3ZPeHFfRmdueWQ1Rkx2THBNbnVsVVktdUlCbmNzOU0?oc=5",
-      "publishedAt": "2026-12-08T12:21:51.000Z"
+      "publishedAt": "2026-12-08T08:00:00.000Z"
     },
     {
       "region": "Nigeria",
@@ -247,17 +303,17 @@
       "publishedAt": "2026-12-07T08:00:00.000Z"
     },
     {
-      "region": "World",
-      "title": "Renewables rapidly gain ground globally as COP31 ends without a fossil fuel deal",
-      "source": "primetimer.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVXNwQVR5MXlMYkRFWHEtVGFMNExIRjNxNTRObUszeUhkSkNRRm9wRFBFN21OeENwSDVuZXF3b2lUX1RyYTVvRnl6cWNMOFRzNXFKQjg3T3FfWVdKczJXNkZCczd2UnM0Vy0yN1VZQWYtZ09jS3VmUkdNSHZ2T1RHemNpUjN5aENOSVNSQ3J0YThUbnJDZlhzeVlUVC1TUTZiYW1pZzl3RWhxS1ZURXZnMlJR?oc=5",
-      "publishedAt": "2026-12-05T12:42:00.000Z"
-    },
-    {
       "region": "Africa",
       "title": "Energy and power",
       "source": "African Development Bank Group",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QQno0LUFFVGZPeFducjlwQ2xFVkJqNUd6dVJpTVIxUF9JN1R2NnQzSTlmQVdibGJOa0dNTVprNkwweGMxNkNJM254RVU0cmd0V0VWb3BHQVd3SEc2NWFIYy15VUhSakxUS0dTcUVLY1k?oc=5",
+      "publishedAt": "2026-12-05T08:00:00.000Z"
+    },
+    {
+      "region": "World",
+      "title": "Renewables rapidly gain ground globally as COP31 ends without a fossil fuel deal",
+      "source": "primetimer.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVXNwQVR5MXlMYkRFWHEtVGFMNExIRjNxNTRObUszeUhkSkNRRm9wRFBFN21OeENwSDVuZXF3b2lUX1RyYTVvRnl6cWNMOFRzNXFKQjg3T3FfWVdKczJXNkZCczd2UnM0Vy0yN1VZQWYtZ09jS3VmUkdNSHZ2T1RHemNpUjN5aENOSVNSQ3J0YThUbnJDZlhzeVlUVC1TUTZiYW1pZzl3RWhxS1ZURXZnMlJR?oc=5",
       "publishedAt": "2026-12-05T08:00:00.000Z"
     },
     {
@@ -430,6 +486,13 @@
     },
     {
       "region": "Africa",
+      "title": "Lyra moves ahead with 128 MW Noko project and takes over 288 MW Mercury project",
+      "source": "Engineering News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb0k5VFJmLWthcVBIazRrOVd5dlowMTkycDJyeHhndWpHWWs0MmlLbE9jZEFoMkRWUVE5aHJoX2pXZVRHWV9VTS1vVkhmZVdHMlpzWmY5YnVWNTI5MHcyYjBqNk4yMGo3N3R0MUN3Q2IzXzZqaTFmSXZLdVhBU2kwdDQ0VzlzX3RQUVc4TnFVajJIejM5M3k3MzdfSFJOSW1yWlJGSldGSHBrSkpZOXB4NVM2NFpqS0NTQjRPMTVYZEYxaThxcUR1ZEZtSEw?oc=5",
+      "publishedAt": "2026-11-26T08:00:00.000Z"
+    },
+    {
+      "region": "Africa",
       "title": "Discovery Green and Kimberly-Clark to match more than 90% of a Cape Town plant’s electricity use with renewable energy",
       "source": "Mynewsdesk",
       "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQc2I0dnpZVVgtVGFZY1ItSEEydHNvMWI5ektZWnZMaTY3MGJfZU01V2g0RHNsRHpSV2NZOHN4TFNyaHFEbGpUS2FoMmo0VFVISlJ2cW0tREk3OVQ2NzRDYm0wc25MS0pXYmdHSlZjMVRldk95ZG1xSFcyM3U2V0tPY2ZLQXBPWUN5akRpSEg3UHUzMElLaGxZdkg3Z3c3MHNvSVZKOG9GWnM0Tm5CWmtyVE01dFM5QTNDYjFycUQtYkJ1eHFCMkUwX3c4UTNwU2l6a2swbDZwOHJDOE5BZUNualBJdnpwclhqSmp2QkpsaThYSGlsYVI2UnpWak13V0RmNVFIMEJoLVBfeEVHaldzcTlxT29tQlZoQmhJRF9IaTRXSGZKcnc?oc=5",
@@ -471,17 +534,17 @@
       "publishedAt": "2026-11-24T08:00:00.000Z"
     },
     {
-      "region": "Nigeria",
-      "title": "Shell sells Daystar power to Elektron energy as West Africa’s C&I solar market expands",
-      "source": "Africa Sustainability Matters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN0F1dFZDemw1M0pZZ3hKSkk5WHZpdkdpejdUMUM4SkxCT0t2ZVA1cGREOHEtQjVrMm1UNnZlZUtpWnRNVkdMMGxRcTJRTXowTmRqYk1BOHBxQ21jbExtNVFCMTZ2RnpsbHdrMF9GczFOem43SVZrelRoVXY2dl9RQl9FWGd4X1prSTRtbXlEUjFHYzhmRkkwUGRWVnpJOEFHa1JlNlJqNC10elFubWRVT0JnSzBMRU43WVZIZ2o1c1NCX00?oc=5",
-      "publishedAt": "2026-11-24T08:00:00.000Z"
-    },
-    {
       "region": "Africa",
       "title": "Eskom Green RFQ raises concerns for South African developers",
       "source": "Energize",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTTdIZUV4U05GX2lYZDdCUHduNmw0Z3Jzam9ya2pud1FCMWZzdTNKczB1VHd5TGFZMkMtNXFac2hiYzZLeld1MVNMeTQ0eUJqRGZUSVNfRnVKSE9ubm5EZnItVmc0TWlJWHRiUEhVTE9ETTJ5cWx1YjNlYUVkQjBBUEZpelJwSTlRT1l2UFpYYmROLUJMRWtZZjd6ZHE2QnZvVTcxejAzVWhJUmwyaVVaTDNBNzl6cENRWUs5WkhjWQ?oc=5",
+      "publishedAt": "2026-11-24T08:00:00.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "Shell sells Daystar power to Elektron energy as West Africa’s C&I solar market expands",
+      "source": "Africa Sustainability Matters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN0F1dFZDemw1M0pZZ3hKSkk5WHZpdkdpejdUMUM4SkxCT0t2ZVA1cGREOHEtQjVrMm1UNnZlZUtpWnRNVkdMMGxRcTJRTXowTmRqYk1BOHBxQ21jbExtNVFCMTZ2RnpsbHdrMF9GczFOem43SVZrelRoVXY2dl9RQl9FWGd4X1prSTRtbXlEUjFHYzhmRkkwUGRWVnpJOEFHa1JlNlJqNC10elFubWRVT0JnSzBMRU43WVZIZ2o1c1NCX00?oc=5",
       "publishedAt": "2026-11-24T08:00:00.000Z"
     },
     {
