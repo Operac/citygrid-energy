@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-18T10:33:31.602Z",
+  "updatedAt": "2026-12-19T10:02:39.709Z",
   "items": [
+    {
+      "region": "World",
+      "title": "The Long Shadow of Hormuz: Repricing the Energy Transition",
+      "source": "orfonline.org",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEJEMXUyWjZORUJCUVladDQza1ZwaDhzaF8wU21hbVJIVnlObXlxODBqR01aYjRJYV9wTXNYc2pfU1N3R1FwMDFDZWZhdXN1b1ZRMjdCVGRHd2hRaU5JZHRWSjhzdFQ1WkZwZUdqMEFnbUg4SmV0cWJqcDZtM3lLdThrZnlJdXpvWGdaMkpWVnNkM0VvUGJr?oc=5",
+      "publishedAt": "2026-12-19T06:14:38.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "Beyond oil and gas: Can renewable energy rescue Nigeria’s economy?",
+      "source": "The Nation Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUFYVENDamFiNUxmMnlQUWNwVUFrdlJ2MU1CbVU2RDlxYlRMYnRwZDU3alpiRkZjT1ExQlVVZVFTZWFuWm1CWWttRXZvNW12bW1PNFVZYnpodThuU0Y2OU9KQWpHcTNBbDJxWDBmckM1bGFFdUd1YWViRG5feGlTeHFrSEJ5ZEVpRFozb2NLbjFzMUZfSUswMlJn0gGfAUFVX3lxTE40ZzVhLWh6aHk0akFZdWJuZ2lqdEFYM1A2dl83UnVNRUJENFRfcXYxR3VNU0M0SXpOUlUzSkpTSTJFYkgzZHh3d3hZQkhpY3l5cDgyTC1FaDFTRmgwZm1XTGhBTFZpQ3JXX2k4eDhJTkhXdDZwa0tQM3oxMUphVzFJVmZLRUVSbUtUQ2lweENoQTVuclJHYVVVa0pZWE03NA?oc=5",
+      "publishedAt": "2026-12-19T00:47:22.000Z"
+    },
+    {
+      "region": "Africa",
+      "title": "South Africa makes fresh push for gas power as solar and battery projects advance",
+      "source": "African Insider",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRnRDaHRoSkYtZV9YeW9zSUhkcUlYUnRnUFFLTWN3UmZ3QjdWVTdIdXdFRUlCcS1lNUk0a25md1ZDZ0xGTUFURnh1RUFVNkZZSE45Z1picDJ5NjI4aDlXOTBFTkZFMFc4RkJtNFA3TGZwOTIzMGNTcjlJcU9rN0FNenBVSjg4Zlg3eGZBSHdial8tbWI3RHQ2UGZidFZVVC1zNzBqLVFSLXNZWWpZR2dzekhjRmFCcHl0UjBMQ3p3TQ?oc=5",
+      "publishedAt": "2026-12-18T16:06:03.000Z"
+    },
+    {
+      "region": "World",
+      "title": "Renewable energy growing despite setbacks",
+      "source": "PressReader",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SbGw2SE5lZ2RCcU9YMjl5VkMyZTFBMjNUUjk1M2xZTzE3TFNsYzR5RXpLY2ZrQ1AzT0VxR1I1ODRlNHZkTjUxVWRSQ2RBTXhEWnE3WHZ3RTN2V3B1RFF4dU5Eckd1VFJSZjlWd0FNTE1OclpZYVEyeW5JTFo5Qnc?oc=5",
+      "publishedAt": "2026-12-18T14:44:17.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "WEC seeks data reforms as Nigeria ranks 94th in Global Energy Index",
+      "source": "Premium Times Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUF9fcVRBTDVfWlpJZW1mSEo0Y3ptbHNVak1BakdsMHpJblpDM25HSE5VdXFJR2p6MnhxOWlqREZBX0h6eHNvMFZGOGU3ejBvUEZVNktRVWtlandYdHNJdnFfVzFkNkRnMHlqSGEwMTZUX1NiNzl4VlRfRWhUQ1BiRWNzR1UxZ1pnYzhIdG1xSTVhZlN2b2QtejNuYUZHRzY4dmtRTkdzQllfenB1Ym9tNDBNYlBYVHFoR2ZzS1UxNFBZdHJfVXZjV0NlQS1OQQ?oc=5",
+      "publishedAt": "2026-12-18T13:49:44.000Z"
+    },
     {
       "region": "Nigeria",
       "title": "Nigeria Gets $400m AfDB Loan to Expand Solar Power to 7.5 Million Nigerians",
@@ -13,14 +48,14 @@
       "title": "Grid Collapses Force Nigerian Businesses to Pay Twice for Electricity, LCCI Warns",
       "source": "Techeconomy",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTVhZSGp2VzNzMmJ6aUI3U19DNnVUT2x0YmNFaUgxajNMTzBpcWtjRkdVdEQtWWt6WTYwV2NSWm04cUNMTVAwYXZlWmxZN1hwQ2VzREs1Z01XVWxnLU9YazRFcldVblZjYXZtYnUyd2pJUmlHam5kVURSRUgzU1dGMVdBRUlhUFBk?oc=5",
-      "publishedAt": "2026-12-18T05:37:25.000Z"
+      "publishedAt": "2026-12-18T05:38:05.000Z"
     },
     {
       "region": "Nigeria",
       "title": "National Grid Collapses Second Time in 24 Hours, Throws Nigeria into Darkness",
       "source": "THISDAYLIVE",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV2tWVldaRzFWUDhINTYwQUpwWGhRTHA0b2NMN1VKUXpPX1pHZnhYT0ZvMmRsVzFxU0hRdXZWVjM5YUlWMm9fTVg3elRINmdPQmRCY1hEZzJpc3RuQVYtUG13b2Fvc2hQUDFxOTE3LVhBQ2JoMjBhaHNKQ1hTdnRDMm15TFNfcDZjaU95VmRFeDdqa3dheDcxckVtUHJkSWljWW1ZeVVvZ0VJaC01cE5qRHYtM0lkMjQ?oc=5",
-      "publishedAt": "2026-12-18T02:58:09.000Z"
+      "publishedAt": "2026-12-18T03:03:53.000Z"
     },
     {
       "region": "Nigeria",
@@ -28,6 +63,13 @@
       "source": "Centre for Research on Energy and Clean Air",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJSk9rTENILUNxTzJjVVZwZjU0bzNBU2JNZmlrajZFVlQ0ZVhjU0VmZS15SzRrdlhKZk5HQmJwYnQ1SUEwOXBTbTljTVpRMVhlazE0LXZHUktQYk40Z3Y0b1JNSWZ1aGxHcEh2VVNlWS05Mm8?oc=5",
       "publishedAt": "2026-12-18T01:00:00.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "AfDB approves $400m loan to bring solar power to 7.5m Nigerians",
+      "source": "The Sun Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNazhSYnduNGpXRFMzLUZpQVVLM1BEUTRGZ3hFelM1SzZEVTduRmc5SDJvNG1tMTlkSDJmUmhsYnpDZE1jQnNRbFI2cExxTXpQd3JSRFN4VEliOWVlSE5GSUNtTF82ZG1DYUdiYmJPQTJDVHIwOXlkb3dwd3RNc1BnVEJxdFN0akJK?oc=5",
+      "publishedAt": "2026-12-18T00:17:48.000Z"
     },
     {
       "region": "Nigeria",
@@ -56,6 +98,13 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmRzB4SVpmSTNoRG8wcWVCcHc5OFo1d2dzWVFzRGZ2N1M2VmFCMm1xR05CU0xsdm5sdUp1UUFWY3gtWmhvWDYzYVZrQldHMXVza0s3OHpwLUs5bWc?oc=5",
       "publishedAt": "2026-12-17T09:33:39.000Z"
+    },
+    {
+      "region": "Africa",
+      "title": "Wind and solar to supply more than 60 percent of SA's electricity by 2042: Ramokgopa",
+      "source": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ3NmaVZ1ejFKMzh4a0dHRkhIQnh5WGhoMjZFMWJtUkJwTm04NlRNeE9qRFVmbnA3d0N5eG5pUVo0dmh1LV9NdnR1Y01FbzFHUXl0X3NiSXB2YnpkdW5PLURNMWo5NTFTSVdrSG5DamJHMnBPTVdVSG5IUzVJeEpPajBSTU8yY3IySFBwbVRQOUhNdXRNbzFWNkZpUFhWRFJVRWFNcmVoNGVCNV9MZHBmbW5uUklpa1hxVHZpZEtR?oc=5",
+      "publishedAt": "2026-12-17T08:00:00.000Z"
     },
     {
       "region": "Nigeria",
@@ -156,7 +205,7 @@
       "publishedAt": "2026-12-13T13:24:24.000Z"
     },
     {
-      "region": "Nigeria",
+      "region": "World",
       "title": "Africa’s energy problem isn’t a shortage of energy. It’s a shortage of systems",
       "source": "Business News Nigeria",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmJ5clEzVTUxRVZzMDF6RVMxX1UweWkzMVhSX3Z3eHZHMmhWQmZNMllVN0JKTk5iZnlOdlphekdWTHJJS05zUHZTZDJETmlKVkRYTFhURzduZV80QjF0WHJpa0x3akQxLVlYZ3BtT3EwSUdyNlBNWjRobHpsM0U5N2djS2JUbGZIOXZXamxxSmJrSW1tVWw5aElMS0FZZmhHeWo2SjN1WjVaMGJUM2dUUw?oc=5",
@@ -182,13 +231,6 @@
       "source": "Daily Kos",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUpVejMzcGlfbU1PNHBkU1VsQXU3OVk5MW9nUXdCY1dyb3Fsbmx2RFNtdV9sUDFKSUVMNF9oU2ZCaVZNSnFoY0s2Nm9yY1l5ODhjcUYtRncwMXhxd1k1RzkyS2tNMnB5UnhudV92REI4OVBUei0tdFRoZ3RfQ2ZhVWVHYlNQekpKeUZza2oyVGZia3ZJc2xxTmJLNy0tLUhrcEo5V1psMnN2eWNFdTdfWmI4QldheGs?oc=5",
       "publishedAt": "2026-12-11T16:07:47.000Z"
-    },
-    {
-      "region": "Africa",
-      "title": "Wind and solar to supply more than 60 percent of SA's electricity by 2042: Ramokgopa",
-      "source": "IOL",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ3NmaVZ1ejFKMzh4a0dHRkhIQnh5WGhoMjZFMWJtUkJwTm04NlRNeE9qRFVmbnA3d0N5eG5pUVo0dmh1LV9NdnR1Y01FbzFHUXl0X3NiSXB2YnpkdW5PLURNMWo5NTFTSVdrSG5DamJHMnBPTVdVSG5IUzVJeEpPajBSTU8yY3IySFBwbVRQOUhNdXRNbzFWNkZpUFhWRFJVRWFNcmVoNGVCNV9MZHBmbW5uUklpa1hxVHZpZEtR?oc=5",
-      "publishedAt": "2026-12-11T08:45:27.000Z"
     },
     {
       "region": "Africa",
@@ -237,7 +279,7 @@
       "title": "Ramokgopa announces key energy procurement milestones",
       "source": "South African Government News Agency",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRnBlWnMyUGxVWEhRMkR0SXpYcUVzMmxlLXFfLTRHcGdZU1ZxSFhrODB4cTZpdkwzS0pqM1FLbzgyaFpmUG1YSjV3U3JPTmZiMm95N2pueTBzMmJQazQ2TWRNNFQ1UUY4STNleUpOZFUxMjFGaHhpQ0U1WTZ2and4ZzROMGR6ZW5xVDZLaTBfRXlwZDREX0xv?oc=5",
-      "publishedAt": "2026-12-10T10:59:32.000Z"
+      "publishedAt": "2026-12-10T08:00:00.000Z"
     },
     {
       "region": "World",
@@ -619,6 +661,13 @@
     },
     {
       "region": "World",
+      "title": "UNEZA eyes $156b annual investments for grids and renewables",
+      "source": "Asian Power",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON1BBVlBQT1NRdFpfci1TZEFzRFlVWDJoUFdmODNuNm5XTzg3YVYybjdJMk4yNDk3d0RuSkMxODRnMktqcHc2b2lrcUdjaHVFZ3VGVXpzajU2R2kwNlRxOVUxVWhQc1BmZWlDVlJRMkFMaE1qV1g5Z2hSbTRPOVNxYzNZUlVUY0ExR0JudkhOcVJ5YkNDVThqdW9fVnR2UG8?oc=5",
+      "publishedAt": "2026-11-20T08:00:00.000Z"
+    },
+    {
+      "region": "World",
       "title": "TERI Launches \"Energy Security and Multilateralism\" at COP31, Calls for a More Representative and Coordinated Global Energy Architecture",
       "source": "Global Agriculture",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZjAydUlzbklxZlE3eWRXelEwaTFxb1BqdURQeDBzMXliejU1VUxXckRuSlZYVjIxazNYSkIxSFdHUFA5U3pzWWNtZ3dGb1l0RkRxRzkxUUtndTVhbGs1NUtSbWhiMkJfWWJfZkdBVkczNGItTHM1eC1IeF9VeVNfVE05d0hFalRYOFQ4X0ZMZEM4WGdwRUpQOGN2b1k1LWRCSTJCd0xDMHJFdVNzR0VIU0hFY25lOG9YRFk3UkZzUDI3dDd5bWtKNXl0MDVDV0xYT290OUdQM3F4QlJ6UFlDOEo3LTVMYlE4RmQ3eS1zMWFsRWc1NDVVNkhQQjZmZzd1bWd5OEk4MkJ6MkRPTlM4?oc=5",
@@ -629,13 +678,6 @@
       "title": "What Nigeria Should Demand at COP31",
       "source": "THISDAYLIVE",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkNoUEx0dWNPeDNLeHp0elgteHZGNUxLTFlDUFI0ak5WQ2d0TWFfQVVEczZpbU5JU2tIcHlac2E1NnNRbVNHaGM2WVI3a2dianJCdnNVeDQ4aXg3VS1NWEF4QURDNW9sTDR3R1pFcWdXbk5WOHk4eFRMWXZJRjV2Yw?oc=5",
-      "publishedAt": "2026-11-20T08:00:00.000Z"
-    },
-    {
-      "region": "World",
-      "title": "UNEZA eyes $156b annual investments for grids and renewables",
-      "source": "Asian Power",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON1BBVlBQT1NRdFpfci1TZEFzRFlVWDJoUFdmODNuNm5XTzg3YVYybjdJMk4yNDk3d0RuSkMxODRnMktqcHc2b2lrcUdjaHVFZ3VGVXpzajU2R2kwNlRxOVUxVWhQc1BmZWlDVlJRMkFMaE1qV1g5Z2hSbTRPOVNxYzNZUlVUY0ExR0JudkhOcVJ5YkNDVThqdW9fVnR2UG8?oc=5",
       "publishedAt": "2026-11-20T08:00:00.000Z"
     },
     {
