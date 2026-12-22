@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-21T11:49:55.926Z",
+  "updatedAt": "2026-12-22T11:37:39.294Z",
   "items": [
+    {
+      "region": "Nigeria",
+      "title": "Nigeria ranks third globally in solar power growth in 2026",
+      "source": "Business News Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWlHWE5XcmFKSzlHOEZOMlBJLUhDRXBBWF9LenA2UjIxOURfVEZmZGdhblNKY2ROLUlRcUNuT0NRRUJaR0tiWFNHUXpvY20zOTRHbTY5YlpWYnozZDVZM042Y1NwNktUWjNwRVQ4MUROMzQya1N2S1hITURZRFZjLWgxcVZ1ZkgteTZJRXl5YUFLOFRCeHU2dGJOdm9Jdw?oc=5",
+      "publishedAt": "2026-12-22T11:23:22.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "Libya targets 10GW electricity capacity",
+      "source": "Peoples Gazette Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnYlZtbUx2YzNmQmlIUDJNV0diT3ZVcTNOWW1qY1FBblEwNVJROTU2cEljMzJEMEhlR21uX0RQY0tZbE0tRWwzLW1JSVBDdGZPdE5HQ0N6YzhNYXNyaUpiWjBOTkNfWElWWEplNXlLMVU?oc=5",
+      "publishedAt": "2026-12-22T11:14:46.000Z"
+    },
+    {
+      "region": "World",
+      "title": "Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity?",
+      "source": "Renewable Energy World",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSWtVMFFjTlNJVTBBNm9VcHA3bWdJVk42d0FMbWJoZ0pTcW9uM1dUa2QtTXZfal9oWTFmSTNrTUlFZHBYd2dFeGpMYmRReUg2QkVUbF91VHBIaURnUXYwS2tRYXNkX2VmcC1KWV9SaXNrVUZTS0g3MERnNWdrcUFmZk9wZTdWLU8yR2N0Mkw4VjB2WEhfX0lOQ0M3RUUyMmhZVkctWXVzV3RuNW9NaFRMMDQxYVg3c19EMmZ3b29wVWJON1JLaUhlZ0pWRmFGVC1YTFZV?oc=5",
+      "publishedAt": "2026-12-22T11:01:28.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "Gasavant targets gas infrastructure ownership in Nigeria",
+      "source": "The Energy Year",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNllnMUVBTHhLN3FhaUgtNzhfTEZ1ZFN4OEkya29PMUVZUU45OGYwb0dJU0lqb2JYRVFfYUJTN1NJVS1fUjZDNnlhUEJQbURibTNSLWE5WW8wS3JTQm9qYTBkVFc4ak5XZUZRVy1Wd0lJUmUtQXA2V2pnZkxzVnN6TUFyb0dnVFZCOU5ENFBoZ09samJ3Z1Zj?oc=5",
+      "publishedAt": "2026-12-22T10:38:21.000Z"
+    },
+    {
+      "region": "World",
+      "title": "Cybersecurity to be key issue for global energy sector in 2027, IEA chief says",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNmFLcHNObFZ2YjhBdWkwTFMtUEZWcEczSWx6V1ZoQ29wLWxIZWU3ZFhmYmJtcEw4WWk1YkllU3gzVXN4VVFjb2Z1eHd3MjdxM2o2NzExS295OU1zTjNqN3N6Y0o4YWhUaGRkWms3RlExakNQZWlfMFJKbHBTWlVrSERTWnJvbHN5NjNGQUtmTkZkZWc3YTl2WDN3cE5yUFFTRnRHQWRPbmRZOXZRQnNPT3B6Y1FlYldObFkwVXBXWG3SAcgBQVVfeXFMTkZVVVVzWmUyR0E1a0FFWE5TclRLalhaSk1NNlZwRjJhRUdNM19fUTRobzdZRkF2NEZaX011UzhwdDZpd3l6WElzeFoxRFNNWktNX3JRaXVia2pGaGd5MThSNThORGxYQmdRclVGS2h1bF9nWHdqWWZ1QjdvTGhGR3Jlay01NF9SdzNGWlpzUE5IX1BwYnVMYW1RNWNLbTJ4NUZFTlp2RVpCS1RJYmtwcUhFX0I3WG5fZVZ2aHZxN1VFNER6NVYxdnQ?oc=5",
+      "publishedAt": "2026-12-21T19:45:35.000Z"
+    },
     {
       "region": "Nigeria",
       "title": "Libya Targets 10 GW of Power Capacity by 2040 as Hybrid Energy Strategy Takes Shape",
@@ -14,6 +49,13 @@
       "source": "LEADERSHIP Newspapers",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjhkWnQ5SjhORzg1dmh1UlZMT1FrQmJ6ZzRmd2VLLWlteVhzbWFZSzhYU3NkMkIwOHI5NHB1UzhwR3JMU2RTN01jeE9rby1hdS1zUXRhUWx3aVIwUDRWM2RXa1E5WEU0bURQM0tNRzVCb0xhbUw3RmFVNHg3TXFqRUJfNVZJaTRrWGlZVHpGS3dlOU5v?oc=5",
       "publishedAt": "2026-12-20T04:12:58.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "Nigeria joins world’s fastest-growing solar power markets",
+      "source": "Punch Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObzZXeWVZSFVlZk0wXzRjNlJJeFJ1VFI1TFN6R05Gd2NGYVROZGhFUlh4c2s5Mi1zSkx6UGlaSWFlejRvUnhGdUFnUTdjNkp4Sk12dk56VnBGYjJqTGlaQU5kSi05djVQUXp4MmRCdjJRRW11OERWakIxOGJpdXJxUmxWVQ?oc=5",
+      "publishedAt": "2026-12-19T23:28:54.000Z"
     },
     {
       "region": "Nigeria",
@@ -70,13 +112,6 @@
       "source": "Premium Times Nigeria",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUF9fcVRBTDVfWlpJZW1mSEo0Y3ptbHNVak1BakdsMHpJblpDM25HSE5VdXFJR2p6MnhxOWlqREZBX0h6eHNvMFZGOGU3ejBvUEZVNktRVWtlandYdHNJdnFfVzFkNkRnMHlqSGEwMTZUX1NiNzl4VlRfRWhUQ1BiRWNzR1UxZ1pnYzhIdG1xSTVhZlN2b2QtejNuYUZHRzY4dmtRTkdzQllfenB1Ym9tNDBNYlBYVHFoR2ZzS1UxNFBZdHJfVXZjV0NlQS1OQQ?oc=5",
       "publishedAt": "2026-12-18T13:49:44.000Z"
-    },
-    {
-      "region": "Africa",
-      "title": "Wind and solar to supply more than 60 percent of SA's electricity by 2042: Ramokgopa",
-      "source": "IOL",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ3NmaVZ1ejFKMzh4a0dHRkhIQnh5WGhoMjZFMWJtUkJwTm04NlRNeE9qRFVmbnA3d0N5eG5pUVo0dmh1LV9NdnR1Y01FbzFHUXl0X3NiSXB2YnpkdW5PLURNMWo5NTFTSVdrSG5DamJHMnBPTVdVSG5IUzVJeEpPajBSTU8yY3IySFBwbVRQOUhNdXRNbzFWNkZpUFhWRFJVRWFNcmVoNGVCNV9MZHBmbW5uUklpa1hxVHZpZEtR?oc=5",
-      "publishedAt": "2026-12-18T08:00:00.000Z"
     },
     {
       "region": "Nigeria",
@@ -262,6 +297,13 @@
     },
     {
       "region": "Africa",
+      "title": "Wind and solar to supply more than 60 percent of SA's electricity by 2042: Ramokgopa",
+      "source": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ3NmaVZ1ejFKMzh4a0dHRkhIQnh5WGhoMjZFMWJtUkJwTm04NlRNeE9qRFVmbnA3d0N5eG5pUVo0dmh1LV9NdnR1Y01FbzFHUXl0X3NiSXB2YnpkdW5PLURNMWo5NTFTSVdrSG5DamJHMnBPTVdVSG5IUzVJeEpPajBSTU8yY3IySFBwbVRQOUhNdXRNbzFWNkZpUFhWRFJVRWFNcmVoNGVCNV9MZHBmbW5uUklpa1hxVHZpZEtR?oc=5",
+      "publishedAt": "2026-12-11T08:00:00.000Z"
+    },
+    {
+      "region": "Africa",
       "title": "Ramokgopa reopens 2,000 MW gas power procurement round as 1,240 MW of solar and storage reach commercial close",
       "source": "Green Building Africa",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX1hGd0VkQlhGeUljaWlWb245dU9sOTFlN0RMMGQwdFJkQWNoWHE0QTUxRmVOeExRcnFZVTB3T2tnblBoVzB3aEN6Zm1YdHlicm5hNWVKcHBReEk3a0tqZW02T2dvcFhEeVQzYnNEMkIxSDdEOGFhcEgtcGpiUlJpLUZoV1RVSjU4Uk4tWTBKSGdsU3dvd1JnSHpOSVctTnhFX1pBekp6UmlJNE9DREJQRDN3QVowRmtSdTlqVHpwTUlSejIwaHE0YVR3VjZobnds?oc=5",
@@ -282,13 +324,6 @@
       "publishedAt": "2026-12-10T16:52:36.000Z"
     },
     {
-      "region": "Africa",
-      "title": "South Africa energy: 1,040MW solar deals, new gas tender",
-      "source": "DNE Africa",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MMWFJYURzV0x0Q0FCcWhxZC1SY0FJVlBOZ19fendhbUVlNlRPREdMcGRQSzA0bjQ1RUZYYjBWbngwcnVicFJoSmlNTnJISkJaNmJNc3NpQmdFMTVkSUJSOWIxc3pnMkQwR1lCb25qTzZlUQ?oc=5",
-      "publishedAt": "2026-12-10T16:06:00.000Z"
-    },
-    {
       "region": "Nigeria",
       "title": "How electric mobility and solar power are shaping recovery in the North-East",
       "source": "Daily Trust",
@@ -300,6 +335,13 @@
       "title": "Ramokgopa announces key energy procurement milestones",
       "source": "South African Government News Agency",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRnBlWnMyUGxVWEhRMkR0SXpYcUVzMmxlLXFfLTRHcGdZU1ZxSFhrODB4cTZpdkwzS0pqM1FLbzgyaFpmUG1YSjV3U3JPTmZiMm95N2pueTBzMmJQazQ2TWRNNFQ1UUY4STNleUpOZFUxMjFGaHhpQ0U1WTZ2and4ZzROMGR6ZW5xVDZLaTBfRXlwZDREX0xv?oc=5",
+      "publishedAt": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "region": "Africa",
+      "title": "South Africa energy: 1,040MW solar deals, new gas tender",
+      "source": "DNE Africa",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MMWFJYURzV0x0Q0FCcWhxZC1SY0FJVlBOZ19fendhbUVlNlRPREdMcGRQSzA0bjQ1RUZYYjBWbngwcnVicFJoSmlNTnJISkJaNmJNc3NpQmdFMTVkSUJSOWIxc3pnMkQwR1lCb25qTzZlUQ?oc=5",
       "publishedAt": "2026-12-10T08:00:00.000Z"
     },
     {
@@ -402,16 +444,16 @@
     },
     {
       "region": "World",
-      "title": "Renewables gain ground globally despite setbacks from pro-oil nations",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWnVib3U3aGowRFU0WU5Velh4Yk9pVHA1UjJEcmZwMzlhTUhhcmVaa3dwc3luZHpkcnI3RmQ5WmR6WGdtMzQ0SkZtbmJaRnV0UWx5cm5pOW51SVhoS2lqSGpzbnNnZFg2dmVrVzNRLV94NElGNjJxUXNtVC11b216N3pocEtWZDFhdkVLY3JPOEQ1eFFleER3a2d2dEd0aUlIV1p5VjJUM2RsczVkVERrVEpQX2hBVFU?oc=5",
+      "title": "Renewable power generation overtakes coal for first time in over a century",
+      "source": "联合早报",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYVZGUU8yT1lYekplTl93dnZDdHF3RVFsRHR5M1F5bndPak1iamk2S2RMSnNSd2cyYnhtYmFkUWcyTDE1cUdiQy1tSEN5RHMxWFo2Y2drOVlxUXRIbFVFZU4wMm1NMkFsS2pEQ3A2QVowQThmamxDUG94RUEwelpQS2dSdkw4YTE2bnhzbi11aERVOUlpeTV4TDNpb0I0UU5QcnFObHJJRWg?oc=5",
       "publishedAt": "2026-12-04T08:00:00.000Z"
     },
     {
       "region": "World",
-      "title": "Renewable power generation overtakes coal for first time in over a century",
-      "source": "联合早报",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYVZGUU8yT1lYekplTl93dnZDdHF3RVFsRHR5M1F5bndPak1iamk2S2RMSnNSd2cyYnhtYmFkUWcyTDE1cUdiQy1tSEN5RHMxWFo2Y2drOVlxUXRIbFVFZU4wMm1NMkFsS2pEQ3A2QVowQThmamxDUG94RUEwelpQS2dSdkw4YTE2bnhzbi11aERVOUlpeTV4TDNpb0I0UU5QcnFObHJJRWg?oc=5",
+      "title": "Renewables gain ground globally despite setbacks from pro-oil nations",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWnVib3U3aGowRFU0WU5Velh4Yk9pVHA1UjJEcmZwMzlhTUhhcmVaa3dwc3luZHpkcnI3RmQ5WmR6WGdtMzQ0SkZtbmJaRnV0UWx5cm5pOW51SVhoS2lqSGpzbnNnZFg2dmVrVzNRLV94NElGNjJxUXNtVC11b216N3pocEtWZDFhdkVLY3JPOEQ1eFFleER3a2d2dEd0aUlIV1p5VjJUM2RsczVkVERrVEpQX2hBVFU?oc=5",
       "publishedAt": "2026-12-04T08:00:00.000Z"
     },
     {
