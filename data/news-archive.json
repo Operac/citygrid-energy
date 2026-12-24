@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-23T11:29:04.240Z",
+  "updatedAt": "2026-12-24T11:29:02.306Z",
   "items": [
+    {
+      "region": "World",
+      "title": "The Rise of Renewables Is About More Than Climate",
+      "source": "Impakter",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1QWtoVVRER3c5SVZlQmdlTzlGSUU5N3VnY0xhbVFuVjFKcWdLbm96VnhUcjZNMFhQSVdUeVFWQ1RKemV4dEZxaXVpQU14NDdCRTZYX1FwT2lNY3E0dEtiNmRNcXhSaHMyT3pMMWE0Qkc2NWlHQ1RZS0dkdw?oc=5",
+      "publishedAt": "2026-12-23T16:36:11.000Z"
+    },
     {
       "region": "Nigeria",
       "title": "Nigeria ranks third globally in solar power growth in 2026",
@@ -324,13 +331,6 @@
       "publishedAt": "2026-12-11T01:01:47.000Z"
     },
     {
-      "region": "Africa",
-      "title": "SA closes $1.2 billion renewable energy, battery projects",
-      "source": "Channel Africa",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORk9HMG5yMEZzeVp0UVdRNnM0VEtQSlFneXRBUkN0NjV2UmJtWnJNZS1acE9FMTZreGhsMUMxVFpzTjJqYmdJX3doZ2s5UjJUeEFLNnlaVkRTLXVRNjRlSXVRTS1pMDVLa2tsLUNmYS1jdlNQZ1pKUE5mZGxQa2hVbTdDUXhpelVrR3Zja0Y1OEZpdzh5WTY2a09XNzRLLW4xMEVHcjdvSGN0WDQ?oc=5",
-      "publishedAt": "2026-12-10T16:52:36.000Z"
-    },
-    {
       "region": "Nigeria",
       "title": "How electric mobility and solar power are shaping recovery in the North-East",
       "source": "Daily Trust",
@@ -346,9 +346,23 @@
     },
     {
       "region": "Africa",
+      "title": "SA closes $1.2 billion renewable energy, battery projects",
+      "source": "Channel Africa",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORk9HMG5yMEZzeVp0UVdRNnM0VEtQSlFneXRBUkN0NjV2UmJtWnJNZS1acE9FMTZreGhsMUMxVFpzTjJqYmdJX3doZ2s5UjJUeEFLNnlaVkRTLXVRNjRlSXVRTS1pMDVLa2tsLUNmYS1jdlNQZ1pKUE5mZGxQa2hVbTdDUXhpelVrR3Zja0Y1OEZpdzh5WTY2a09XNzRLLW4xMEVHcjdvSGN0WDQ?oc=5",
+      "publishedAt": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "region": "Africa",
       "title": "South Africa energy: 1,040MW solar deals, new gas tender",
       "source": "DNE Africa",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MMWFJYURzV0x0Q0FCcWhxZC1SY0FJVlBOZ19fendhbUVlNlRPREdMcGRQSzA0bjQ1RUZYYjBWbngwcnVicFJoSmlNTnJISkJaNmJNc3NpQmdFMTVkSUJSOWIxc3pnMkQwR1lCb25qTzZlUQ?oc=5",
+      "publishedAt": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "region": "Africa",
+      "title": "Gas IPP Bid Window 1.5 RFP out as 1,040MW of solar reaches close",
+      "source": "businessnewssouthafrica.co.za",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONGcxQ01ndFBoWXNPdk9PR2JZZkEtQ3Zldm9MQXg3d3Q5dlB4UVpueXUxdGtKaE1hMWh3Q3ktMFlVVUNXZk9mSzJJUlN3bm9BMGdHWVo5NjNIQk1BNW9tbzByWXRrY0FyWEprUzA5RGN5T3pQZVZZeWVHN3Z3TmpTR2dtY0ZmVmp6b0pYV3NpVXcxZHRfZDFjQjYzeTBLSFZaRmE0N1AySG5CSEdnS1VVMVNjMUNlRUJjTF9abGIySTk3dG83eFpqMHFRQTUwTjZiaS1KY3pqQQ?oc=5",
       "publishedAt": "2026-12-10T08:00:00.000Z"
     },
     {
@@ -534,18 +548,18 @@
       "publishedAt": "2026-12-01T21:50:06.000Z"
     },
     {
-      "region": "Africa",
-      "title": "African data centre power demand forecast to rise fivefold by 2035",
-      "source": "energize.co.za",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaVd6SVh3dG4tenowVXBNSGdtMGxlaVRxcndoSzNJREVfSnQ4RV9uTTZSb3FBbGROQk1jcS1xdm1kd0w3WnhLc1FXSmQtX1AzcFlYN1NvTkNWeVhMZ2g0dm5KY3FLcVE2RWstUTVVT3hkV0xGVzlid2tHc28xbXg2QW1uQ0F6TWhGZDVBbnZKY3FrQQ?oc=5",
-      "publishedAt": "2026-12-01T16:34:21.000Z"
-    },
-    {
       "region": "Nigeria",
       "title": "Solar Cuts Nigerian Household Energy Spending by 76%, new study finds",
       "source": "Techeconomy",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xd0JYM3o3RVlVcWZ6aVFnS0I3TlVpU2NqaEFoMVNEM2NIR3FGd2xoZEotRHQ3cVhyc0IxeFNHUktDX2JrXzJONkh4ZExhbzBtTWVNQlBMMzd6eEdYUGxoZ1lNSWhicWxabnc2WGVQY3pxM25VTzFzdUU0ZEtRWGs?oc=5",
       "publishedAt": "2026-12-01T11:46:24.000Z"
+    },
+    {
+      "region": "Africa",
+      "title": "African data centre power demand forecast to rise fivefold by 2035",
+      "source": "energize.co.za",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaVd6SVh3dG4tenowVXBNSGdtMGxlaVRxcndoSzNJREVfSnQ4RV9uTTZSb3FBbGROQk1jcS1xdm1kd0w3WnhLc1FXSmQtX1AzcFlYN1NvTkNWeVhMZ2g0dm5KY3FLcVE2RWstUTVVT3hkV0xGVzlid2tHc28xbXg2QW1uQ0F6TWhGZDVBbnZKY3FrQQ?oc=5",
+      "publishedAt": "2026-12-01T08:00:00.000Z"
     },
     {
       "region": "Nigeria",
