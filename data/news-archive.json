@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-30T11:53:24.033Z",
+  "updatedAt": "2026-12-31T12:20:14.824Z",
   "items": [
     {
       "region": "Nigeria",
       "title": "Solar Panel Imports Jump 169% As Nigerians Seek Alternatives To Grid",
       "source": "LEADERSHIP Newspapers",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjhkWnQ5SjhORzg1dmh1UlZMT1FrQmJ6ZzRmd2VLLWlteVhzbWFZSzhYU3NkMkIwOHI5NHB1UzhwR3JMU2RTN01jeE9rby1hdS1zUXRhUWx3aVIwUDRWM2RXa1E5WEU0bURQM0tNRzVCb0xhbUw3RmFVNHg3TXFqRUJfNVZJaTRrWGlZVHpGS3dlOU5v?oc=5",
-      "publishedAt": "2026-12-30T10:58:41.000Z"
+      "publishedAt": "2026-12-31T11:53:41.000Z"
     },
     {
       "region": "World",
@@ -213,6 +213,13 @@
     },
     {
       "region": "Africa",
+      "title": "Eskom seeks private sector partner for 3 000MW Richards Bay gas to power project",
+      "source": "Green Building Africa",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ08yLVZiLWd4WE1HazhkVC1NdVVfNVFKZ0tQMzVBVjVWZ1ZNbHJYUFhXeE1GVXFvUk1HbWU3VF9jNW92cHVPN1Z0dFhnZGlTTlhHelJ4eVhlQlZuaUdQR3ZHUVdCaHk3THllb1BUYm5uR1EyeUVlZG8yTkhLR1RaUlJtUVEtTkY1NWs3X3RjcDdLUTlheF93dXFlSUxnbHlPZ1NZNXh2QmR5LWEyZ2NjMjMwSDltaGFoR01Z?oc=5",
+      "publishedAt": "2026-12-16T08:00:00.000Z"
+    },
+    {
+      "region": "Africa",
       "title": "Renewable Energy Independent Power Producer Procurement Programme - Bid Window 7, South Africa - update",
       "source": "Engineering News",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMkk0MnltNmgxVTVESWlZTWRaTllyOWx0SnNiZm83NEt6VGtZWVFvUnpBUWZnN3JnSF9sUGV2b0FrTWJKbnVOSVMxdjVmaWZSazV5bHliWnpubjFUejRmSlg1YjJLR210TzFUcGJkV05Hd2VqQVRTQXp3MFFCcmxyTFJfMENMSXZWZTZGSFlhVGo2U3V6a3V5TUEtUThwRGx6VG5wZW5KNUdtUWxwdFVTLXFmNU5UalRuZXU2bmZHYlJ1ODRZVXZRRW9LNDlIblNmVDR6T00wSF9Ba0toM3JlNjVOUEFxdw?oc=5",
@@ -282,17 +289,17 @@
       "publishedAt": "2026-12-14T08:00:00.000Z"
     },
     {
-      "region": "Nigeria",
-      "title": "AI and The Generator Republic",
-      "source": "Techeconomy",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VanVnV3hUeEF1Qk03YVI3ejJUQU1mSGdTMVJZTE1ob29iSmE2MXFkbFBVZnFObWN6MDJsbl9pcFZucUpFS3Y4UGhMN2JHUDVxMDRJQUkyT21uQTQ5VmhQU3VR?oc=5",
-      "publishedAt": "2026-12-14T08:00:00.000Z"
-    },
-    {
       "region": "World",
       "title": "Renewable energy investment surges despite setback at COP31 summit",
       "source": "The Climate Watch",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNblZGWEpCaF9Qd3JiTWVJWHEwSnZBVDZnWE5ZZWtIaEZCZHZnUE04aVpkZ0YxNi01QkdrV05jTDM1SlJYd0NJQkExUmp2bHN4Ynk1ZUlZVExRdGRqWnpQSlR2SXlHa1dlelZ2Zm1LVWZ0S0dPbHY0Y0FGUHNiLVUzUFgzbFYyWWJQa2VSVlc5WFd3Nm5wM1lLSmJOYw?oc=5",
+      "publishedAt": "2026-12-14T08:00:00.000Z"
+    },
+    {
+      "region": "Nigeria",
+      "title": "AI and The Generator Republic",
+      "source": "Techeconomy",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VanVnV3hUeEF1Qk03YVI3ejJUQU1mSGdTMVJZTE1ob29iSmE2MXFkbFBVZnFObWN6MDJsbl9pcFZucUpFS3Y4UGhMN2JHUDVxMDRJQUkyT21uQTQ5VmhQU3VR?oc=5",
       "publishedAt": "2026-12-14T08:00:00.000Z"
     },
     {
@@ -353,9 +360,9 @@
     },
     {
       "region": "Africa",
-      "title": "South Africa’s IPP Office invites bids for 2,000 MW of gas power under Bid Window 1.5",
-      "source": "Green Building Africa",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOGsxNVo1MWRtTDQtcUtheFBkcXVfbGpqZkdTMlVEMUNva2JXTVZRcUh1ZDhxMk5GY1VMY1Y3NTdqalUySUhUV3hRT3dsOEhMR1pZWDVFbWp6elhxZERyS0RaR0d1Sl9Ca3A3UnVFV19LdDl5NHVHc2p4WUlzM2ktMV9CTVBYMnZuOExSdjBIX3I1YXl1Y2lPaTVOUmdoZ2FiYVA5bG5HVmZtVFZuUVBsY0hTSWtFaVV0el9LSFFzaw?oc=5",
+      "title": "Ummbila Emoyeni Wind Farm, South Africa - update",
+      "source": "Engineering News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVjIyTkkzTGU0d0h5TEtNWmlhb2hJRkd6ekIwNHJNcThVSjdGa0ptMVVVSUhncTQ5RGdHVDN1UnF3Rmw3NEFYTk1RTDBDNzF4a1NkaVVBY3YwWmF5eGd0UGIxdnNNZ0dwc2o2Ui1zajdLTG5DZFpESXlpdV80TnZDb04zTFNrSVF3VXc3R0tJLV9Pdm9XbTNGOGNkVHlBUQ?oc=5",
       "publishedAt": "2026-12-11T08:00:00.000Z"
     },
     {
@@ -367,9 +374,9 @@
     },
     {
       "region": "Africa",
-      "title": "Ummbila Emoyeni Wind Farm, South Africa - update",
-      "source": "Engineering News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVjIyTkkzTGU0d0h5TEtNWmlhb2hJRkd6ekIwNHJNcThVSjdGa0ptMVVVSUhncTQ5RGdHVDN1UnF3Rmw3NEFYTk1RTDBDNzF4a1NkaVVBY3YwWmF5eGd0UGIxdnNNZ0dwc2o2Ui1zajdLTG5DZFpESXlpdV80TnZDb04zTFNrSVF3VXc3R0tJLV9Pdm9XbTNGOGNkVHlBUQ?oc=5",
+      "title": "South Africa’s IPP Office invites bids for 2,000 MW of gas power under Bid Window 1.5",
+      "source": "Green Building Africa",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOGsxNVo1MWRtTDQtcUtheFBkcXVfbGpqZkdTMlVEMUNva2JXTVZRcUh1ZDhxMk5GY1VMY1Y3NTdqalUySUhUV3hRT3dsOEhMR1pZWDVFbWp6elhxZERyS0RaR0d1Sl9Ca3A3UnVFV19LdDl5NHVHc2p4WUlzM2ktMV9CTVBYMnZuOExSdjBIX3I1YXl1Y2lPaTVOUmdoZ2FiYVA5bG5HVmZtVFZuUVBsY0hTSWtFaVV0el9LSFFzaw?oc=5",
       "publishedAt": "2026-12-11T08:00:00.000Z"
     },
     {
@@ -409,16 +416,23 @@
     },
     {
       "region": "Africa",
-      "title": "South Africa energy: 1,040MW solar deals, new gas tender",
-      "source": "DNE Africa",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MMWFJYURzV0x0Q0FCcWhxZC1SY0FJVlBOZ19fendhbUVlNlRPREdMcGRQSzA0bjQ1RUZYYjBWbngwcnVicFJoSmlNTnJISkJaNmJNc3NpQmdFMTVkSUJSOWIxc3pnMkQwR1lCb25qTzZlUQ?oc=5",
+      "title": "Five more solar and two battery projects advance to commercial close",
+      "source": "Engineering News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkdsT2JROFgyMUpNRXRTbXcwak9sQ0FzU1ZBVjl1THNTRG5UREppN0R2ZExtQmhNajFzV2tOVXdrT004SDRUblNNRkpZVk43YTNvXy10LWRwVHhNemp6TTRweERpY29rQzNmQkFPbm5Cc1dPWGc2dlRvT2RrUFdoNWF4MzRySHlSRUQyQjVsNVdTQUJjTmQ0eVFNX2c2ZWdvTHBNMG5jNnpTSWtzU0xLam5FLUpueU8tTTRPajJB?oc=5",
       "publishedAt": "2026-12-10T08:00:00.000Z"
     },
     {
       "region": "Africa",
-      "title": "Five more solar and two battery projects advance to commercial close",
-      "source": "Engineering News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkdsT2JROFgyMUpNRXRTbXcwak9sQ0FzU1ZBVjl1THNTRG5UREppN0R2ZExtQmhNajFzV2tOVXdrT004SDRUblNNRkpZVk43YTNvXy10LWRwVHhNemp6TTRweERpY29rQzNmQkFPbm5Cc1dPWGc2dlRvT2RrUFdoNWF4MzRySHlSRUQyQjVsNVdTQUJjTmQ0eVFNX2c2ZWdvTHBNMG5jNnpTSWtzU0xLam5FLUpueU8tTTRPajJB?oc=5",
+      "title": "Ramokgopa moves to revive stalled 2,000MW gas-to-power programme",
+      "source": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMFpYdnNGU0FBNmpwRkt1eExEZ3k1SFlwanBfSXA3aldycG54T1cxQXBnN29pdUhCZUttcE1UeGh1UmN6dGg2V3o5UXAwQjh2THJ1ZUwzRFlXU2E0X3pKZXdfdGxELUxnUDRhakZROHZqUi1SdjhfVW9BRnVfRnZMRFBBTEo4YUVib2Y5Vlp1QXdfclhiVVlONlR0cFQyNTlBS2N1VA?oc=5",
+      "publishedAt": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "region": "Africa",
+      "title": "South Africa energy: 1,040MW solar deals, new gas tender",
+      "source": "DNE Africa",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MMWFJYURzV0x0Q0FCcWhxZC1SY0FJVlBOZ19fendhbUVlNlRPREdMcGRQSzA0bjQ1RUZYYjBWbngwcnVicFJoSmlNTnJISkJaNmJNc3NpQmdFMTVkSUJSOWIxc3pnMkQwR1lCb25qTzZlUQ?oc=5",
       "publishedAt": "2026-12-10T08:00:00.000Z"
     },
     {
