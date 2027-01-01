@@ -1,12 +1,19 @@
 {
-  "updatedAt": "2026-12-31T12:20:14.824Z",
+  "updatedAt": "2027-01-01T12:49:45.948Z",
   "items": [
     {
       "region": "Nigeria",
       "title": "Solar Panel Imports Jump 169% As Nigerians Seek Alternatives To Grid",
       "source": "LEADERSHIP Newspapers",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjhkWnQ5SjhORzg1dmh1UlZMT1FrQmJ6ZzRmd2VLLWlteVhzbWFZSzhYU3NkMkIwOHI5NHB1UzhwR3JMU2RTN01jeE9rby1hdS1zUXRhUWx3aVIwUDRWM2RXa1E5WEU0bURQM0tNRzVCb0xhbUw3RmFVNHg3TXFqRUJfNVZJaTRrWGlZVHpGS3dlOU5v?oc=5",
-      "publishedAt": "2026-12-31T11:53:41.000Z"
+      "publishedAt": "2027-01-01T11:57:54.000Z"
+    },
+    {
+      "region": "Africa",
+      "title": "Wind and solar to supply more than 60 percent of SA's electricity by 2042: Ramokgopa",
+      "source": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ3NmaVZ1ejFKMzh4a0dHRkhIQnh5WGhoMjZFMWJtUkJwTm04NlRNeE9qRFVmbnA3d0N5eG5pUVo0dmh1LV9NdnR1Y01FbzFHUXl0X3NiSXB2YnpkdW5PLURNMWo5NTFTSVdrSG5DamJHMnBPTVdVSG5IUzVJeEpPajBSTU8yY3IySFBwbVRQOUhNdXRNbzFWNkZpUFhWRFJVRWFNcmVoNGVCNV9MZHBmbW5uUklpa1hxVHZpZEtR?oc=5",
+      "publishedAt": "2027-01-01T05:55:04.000Z"
     },
     {
       "region": "World",
@@ -247,6 +254,13 @@
       "publishedAt": "2026-12-15T08:00:00.000Z"
     },
     {
+      "region": "Africa",
+      "title": "Eskom starts process to identify a strategic partner for its 3 000 MW Richards Bay gas-to-power project",
+      "source": "Engineering News",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPS1ZtQTNwUVhJYjhQS29JSUszeldJd2RGUENRNkszTDlTWXhWeVEyM2hLMDJnakNKeGg1ODZGeVlDQXJ0dXZuMlh0Tlk0NkdpNG5fUURTZ0RsZ1ZUZkhXbUF6RDdmcDNTNHFaLUxqVzZhUTRqMi1uQ29ydXlEZmlQV1RWMXlQRlFTeGtidUdtR3JJaGlQV3RmMjU5eS04RUpMVl9leGtBbHdsRngwQ0haNHJJMmJTaG9OaGxnZkVwclRJVi0tMnB0dU1xNURwT3RYVkFlbmwzLTE2YnFaeU9MVDZGd20?oc=5",
+      "publishedAt": "2026-12-15T08:00:00.000Z"
+    },
+    {
       "region": "World",
       "title": "Global Energy Jobs Reach 78.2 Million as Renewable Power, Electrification and India Drive Employment Growth",
       "source": "GreentechLead",
@@ -289,17 +303,17 @@
       "publishedAt": "2026-12-14T08:00:00.000Z"
     },
     {
-      "region": "World",
-      "title": "Renewable energy investment surges despite setback at COP31 summit",
-      "source": "The Climate Watch",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNblZGWEpCaF9Qd3JiTWVJWHEwSnZBVDZnWE5ZZWtIaEZCZHZnUE04aVpkZ0YxNi01QkdrV05jTDM1SlJYd0NJQkExUmp2bHN4Ynk1ZUlZVExRdGRqWnpQSlR2SXlHa1dlelZ2Zm1LVWZ0S0dPbHY0Y0FGUHNiLVUzUFgzbFYyWWJQa2VSVlc5WFd3Nm5wM1lLSmJOYw?oc=5",
-      "publishedAt": "2026-12-14T08:00:00.000Z"
-    },
-    {
       "region": "Nigeria",
       "title": "AI and The Generator Republic",
       "source": "Techeconomy",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VanVnV3hUeEF1Qk03YVI3ejJUQU1mSGdTMVJZTE1ob29iSmE2MXFkbFBVZnFObWN6MDJsbl9pcFZucUpFS3Y4UGhMN2JHUDVxMDRJQUkyT21uQTQ5VmhQU3VR?oc=5",
+      "publishedAt": "2026-12-14T08:00:00.000Z"
+    },
+    {
+      "region": "World",
+      "title": "Renewable energy investment surges despite setback at COP31 summit",
+      "source": "The Climate Watch",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNblZGWEpCaF9Qd3JiTWVJWHEwSnZBVDZnWE5ZZWtIaEZCZHZnUE04aVpkZ0YxNi01QkdrV05jTDM1SlJYd0NJQkExUmp2bHN4Ynk1ZUlZVExRdGRqWnpQSlR2SXlHa1dlelZ2Zm1LVWZ0S0dPbHY0Y0FGUHNiLVUzUFgzbFYyWWJQa2VSVlc5WFd3Nm5wM1lLSmJOYw?oc=5",
       "publishedAt": "2026-12-14T08:00:00.000Z"
     },
     {
@@ -352,10 +366,10 @@
       "publishedAt": "2026-12-11T08:00:00.000Z"
     },
     {
-      "region": "Africa",
-      "title": "Wind and solar to supply more than 60 percent of SA's electricity by 2042: Ramokgopa",
-      "source": "IOL",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ3NmaVZ1ejFKMzh4a0dHRkhIQnh5WGhoMjZFMWJtUkJwTm04NlRNeE9qRFVmbnA3d0N5eG5pUVo0dmh1LV9NdnR1Y01FbzFHUXl0X3NiSXB2YnpkdW5PLURNMWo5NTFTSVdrSG5DamJHMnBPTVdVSG5IUzVJeEpPajBSTU8yY3IySFBwbVRQOUhNdXRNbzFWNkZpUFhWRFJVRWFNcmVoNGVCNV9MZHBmbW5uUklpa1hxVHZpZEtR?oc=5",
+      "region": "World",
+      "title": "Renewable Friday: More Coal, More CO2, More Renewables",
+      "source": "Daily Kos",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUpVejMzcGlfbU1PNHBkU1VsQXU3OVk5MW9nUXdCY1dyb3Fsbmx2RFNtdV9sUDFKSUVMNF9oU2ZCaVZNSnFoY0s2Nm9yY1l5ODhjcUYtRncwMXhxd1k1RzkyS2tNMnB5UnhudV92REI4OVBUei0tdFRoZ3RfQ2ZhVWVHYlNQekpKeUZza2oyVGZia3ZJc2xxTmJLNy0tLUhrcEo5V1psMnN2eWNFdTdfWmI4QldheGs?oc=5",
       "publishedAt": "2026-12-11T08:00:00.000Z"
     },
     {
@@ -363,13 +377,6 @@
       "title": "Ummbila Emoyeni Wind Farm, South Africa - update",
       "source": "Engineering News",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVjIyTkkzTGU0d0h5TEtNWmlhb2hJRkd6ekIwNHJNcThVSjdGa0ptMVVVSUhncTQ5RGdHVDN1UnF3Rmw3NEFYTk1RTDBDNzF4a1NkaVVBY3YwWmF5eGd0UGIxdnNNZ0dwc2o2Ui1zajdLTG5DZFpESXlpdV80TnZDb04zTFNrSVF3VXc3R0tJLV9Pdm9XbTNGOGNkVHlBUQ?oc=5",
-      "publishedAt": "2026-12-11T08:00:00.000Z"
-    },
-    {
-      "region": "World",
-      "title": "Renewable Friday: More Coal, More CO2, More Renewables",
-      "source": "Daily Kos",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUpVejMzcGlfbU1PNHBkU1VsQXU3OVk5MW9nUXdCY1dyb3Fsbmx2RFNtdV9sUDFKSUVMNF9oU2ZCaVZNSnFoY0s2Nm9yY1l5ODhjcUYtRncwMXhxd1k1RzkyS2tNMnB5UnhudV92REI4OVBUei0tdFRoZ3RfQ2ZhVWVHYlNQekpKeUZza2oyVGZia3ZJc2xxTmJLNy0tLUhrcEo5V1psMnN2eWNFdTdfWmI4QldheGs?oc=5",
       "publishedAt": "2026-12-11T08:00:00.000Z"
     },
     {
@@ -531,6 +538,13 @@
       "title": "A.P. Moller Capital acquires Mainstream Renewable Power South Africa",
       "source": "Engineering News",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSFl5dUhJOGMzUzVvTU9PMXhRNHpvcUFkY1RpbnMzR0ZiQ1BBOFFQbWpjS3lQM0RVN2R2TmQ3MENIa2pxeF8zZlcyTWxBMnlxc0ZORkZRdVcwSjEydlNkRHR1S0hQZEhCYWZ0dlFPLXVfalJvUmxaT1BqQVEwdEFZZXRxWDNtMEh3X2g5bjZMeVY3aGszdFBJNGFJU2FIQjlCcDBkS0o3czZ5QVM3OU1wZk5GTGtoZmhrLUpV?oc=5",
+      "publishedAt": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "region": "Africa",
+      "title": "EAAIF, Ninety One close €42.4m in financing for Côte d’Ivoire solar plant",
+      "source": "Engineering News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeGpGckN1ZW9Uc2ZidkVRRndobjFZbHU2anZHNFA0WmQ4TEVUd0RqSGVtYzNmVHU1aEU4V2lFUjFxRjRGU29zQVZpaHQzNXpMX2E5RXV6TkZ6MndveVZkV0hFNG1vTXNkRGg2WEJFUnVOdTZiQVFlMjFIUlFKUjBQWW5Yak4zNFBESTB1ZjdkbllJcmhMOFNWZFRGOVpELWJXeDBVeGdiTnM4ZE1aSVJ2VURFZVZUQVgzV1R3b053?oc=5",
       "publishedAt": "2026-12-04T08:00:00.000Z"
     },
     {
